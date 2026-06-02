@@ -1,0 +1,59 @@
+﻿@page "/Account/Manage/Disable2fa"
+
+@using Microsoft.AspNetCore.Identity
+@using RhymeContest.Data
+
+@inject UserManager<ApplicationUser> UserManager
+@inject IdentityUserAccessor UserAccessor
+@inject IdentityRedirectManager RedirectManager
+@inject ILogger<Disable2fa> Logger
+
+<PageTitle>Отключить двухфакторную аутентификацию (2FA)</PageTitle>
+
+<StatusMessage />
+
+<div class="title title-secondary">
+    <div class="title-content-text-secondary">Отключить двухфакторную аутентификацию (2FA)</div>
+</div>
+<span>Это действие отключает только 2FA.</span>
+<span>
+    Отключение 2FA не приводит к изменению ключей, используемых в приложениях для проверки подлинности. Если вы хотите изменить ключ
+, используемый в приложении для проверки подлинности, вам следует <a href="Account/Manage/ResetAuthenticator">сбросьте свои ключи аутентификации.</a>
+</span>
+<div class="block-content">
+    <form @formname="disable-2fa" @onsubmit="OnSubmitAsync" method="post">
+        <AntiforgeryToken />
+        <DxButton CssClass="w-100" Text="Отключить 2FA" RenderStyle="ButtonRenderStyle.Danger" SubmitFormOnClick="true"></DxButton>
+    </form>
+</div>
+
+
+
+@code {
+    private ApplicationUser user = default!;
+
+    [CascadingParameter]
+    private HttpContext HttpContext { get; set; } = default!;
+
+    protected override async Task OnInitializedAsync() {
+        user = await UserAccessor.GetRequiredUserAsync(HttpContext);
+
+        if(HttpMethods.IsGet(HttpContext.Request.Method) && !await UserManager.GetTwoFactorEnabledAsync(user)) {
+            throw new InvalidOperationException("Не удается отключить 2FA для пользователя, так как в данный момент он не включен.");
+        }
+    }
+
+    private async Task OnSubmitAsync() {
+        var disable2faResult = await UserManager.SetTwoFactorEnabledAsync(user, false);
+        if(!disable2faResult.Succeeded) {
+            throw new InvalidOperationException("Произошла непредвиденная ошибка при отключении 2FA.");
+        }
+
+        var userId = await UserManager.GetUserIdAsync(user);
+        Logger.LogInformation("User with ID '{UserId}' has disabled 2fa.", userId);
+        RedirectManager.RedirectToWithStatus(
+            "Account/Manage/TwoFactorAuthentication",
+            "2fa has been disabled. You can reenable 2fa when you setup an authenticator app",
+            HttpContext);
+    }
+}

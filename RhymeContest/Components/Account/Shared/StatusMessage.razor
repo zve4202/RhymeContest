@@ -1,0 +1,18 @@
+@if (!string.IsNullOrWhiteSpace(Message))
+{
+    <div class="@AlertClass" role="alert">
+        @Message
+    </div>
+}
+
+@code {
+    [Parameter]
+    public string? Message { get; set; }
+
+    private string AlertClass => IsError
+        ? "alert alert-danger"
+        : "alert alert-success";
+
+    private bool IsError =>
+        Message?.StartsWith("Error", StringComparison.OrdinalIgnoreCase) == true;
+}

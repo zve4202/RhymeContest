@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11822.322
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RhymeContest", "RhymeContest\RhymeContest.csproj", "{5A1601BA-4E03-4A1B-9191-9C7CC6EF5C0F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppCleaner", "..\..\GH.Meshok.Sln\AppCleaner\AppCleaner.csproj", "{7A06892A-5427-8F81-D46B-9C5B3A0691CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A1601BA-4E03-4A1B-9191-9C7CC6EF5C0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A1601BA-4E03-4A1B-9191-9C7CC6EF5C0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A1601BA-4E03-4A1B-9191-9C7CC6EF5C0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A1601BA-4E03-4A1B-9191-9C7CC6EF5C0F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A06892A-5427-8F81-D46B-9C5B3A0691CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A06892A-5427-8F81-D46B-9C5B3A0691CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A06892A-5427-8F81-D46B-9C5B3A0691CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A06892A-5427-8F81-D46B-9C5B3A0691CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9A96042B-C2DF-4971-B3CC-6A4D7E6AA131}
+	EndGlobalSection
+EndGlobal

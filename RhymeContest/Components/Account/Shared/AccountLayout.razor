@@ -1,0 +1,28 @@
+﻿@inherits LayoutComponentBase
+@layout RhymeContest.Components.Layout.MainLayout
+@inject NavigationManager NavigationManager
+
+@if (HttpContext is null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    @Body
+}
+
+@code {
+    [CascadingParameter]
+    private HttpContext? HttpContext { get; set; }
+
+    protected override void OnParametersSet()
+    {
+        if (HttpContext is null)
+        {
+            // Если этот код запущен, то в данный момент мы выполняем рендеринг в интерактивном режиме, поэтому HttpContext отсутствует.
+            // На страницах идентификации необходимо установить файлы cookie, поэтому для них требуется HttpContext. Для достижения этой цели мы
+            // необходимо вернуться из интерактивного режима на страницу, отображаемую сервером.
+            NavigationManager.Refresh(forceReload: true);
+        }
+    }
+}

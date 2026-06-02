@@ -1,0 +1,23 @@
+﻿<StatusMessage Message="@StatusMessage" />
+<div class="title">
+    <div class="title-content-text-secondary">Коды восстановления</div>
+</div>
+<div class="manage-content">
+    <div>Храните эти коды в надежном месте.</div>
+    <div>Если вы потеряете свое устройство и у вас не будет кодов для восстановления, вы потеряете доступ к своей учетной записи.</div>
+    <div class="codes">
+        @foreach(var recoveryCode in RecoveryCodes) {
+            <div>
+                <code class="recovery-code">@recoveryCode</code>
+            </div>
+        }
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public string[] RecoveryCodes { get; set; } = [];
+
+    [Parameter]
+    public string? StatusMessage { get; set; }
+}

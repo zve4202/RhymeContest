@@ -1,0 +1,37 @@
+﻿@* Error.razor *@
+@page "/Error"
+@using System.Diagnostics
+
+<PageTitle>Error</PageTitle>
+
+<h1 class="text-danger">Error.</h1>
+<h2 class="text-danger">При обработке вашего запроса произошла ошибка.</h2>
+
+@if (ShowRequestId)
+{
+    <p>
+        <strong>Идентификатор запроса:</strong> <code>@RequestId</code>
+    </p>
+}
+
+<h3>Режим разработки</h3>
+<p>
+    Переключение на <strong>Development</strong> среда отобразит более подробную информацию о произошедшей ошибке.
+</p>
+<p>
+    <strong>Среда разработки не должна быть включена для развернутых приложений.</strong>
+    Это может привести к отображению конфиденциальной информации из исключений для конечных пользователей.
+    Для локальной отладки включите <strong>Development</strong>окружающей среды, установив<strong>ASPNETCORE_ENVIRONMENT</strong>переменная среды для<strong>Development</strong>
+    и перезапуск приложения.
+</p>
+
+@code{
+    [CascadingParameter]
+    private HttpContext? HttpContext { get; set; }
+
+    private string? RequestId { get; set; }
+    private bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
+
+    protected override void OnInitialized() =>
+        RequestId = Activity.Current?.Id ?? HttpContext?.TraceIdentifier;
+}

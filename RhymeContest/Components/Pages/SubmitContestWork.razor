@@ -1,0 +1,177 @@
+﻿@* SubmitContestWork *@
+@page "/contest/{ContestId:int}/submit-work"
+
+@using Microsoft.AspNetCore.Components.Authorization
+@using RhymeContest.Data.Entities
+@using RhymeContest.Services
+
+@inject ContestWorkService ContestWorkService
+@inject PoetryContestService PoetryContestService
+@inject AuthenticationStateProvider AuthenticationStateProvider
+
+<h3>Отправить работу на конкурс</h3>
+
+@if (!string.IsNullOrWhiteSpace(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+@if (!string.IsNullOrWhiteSpace(successMessage))
+{
+    <div class="alert alert-success">@successMessage</div>
+}
+
+<div class="card mb-3">
+    <div class="card-body">
+        <select class="form-select" @bind="selectedTopicId">
+            <option value="0">Выберите тему</option>
+
+            @foreach (var topic in topics)
+            {
+                <option value="@topic.Id">
+                    @topic.ContestTopicType.Name: @topic.TopicText
+                </option>
+            }
+        </select>
+
+        <div class="mb-3">
+            <label class="form-label">Название работы</label>
+            <input class="form-control" @bind="title" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Текст работы</label>
+            <textarea class="form-control" rows="10" @bind="text"></textarea>
+        </div>
+
+        <button class="btn btn-primary" @onclick="SubmitAsync">
+            Отправить
+        </button>
+    </div>
+</div>
+
+<h4>Мои работы</h4>
+
+@if (myWorks.Count == 0)
+{
+    <p>Вы ещё не отправляли работы на этот конкурс.</p>
+}
+else
+{
+    <div class="d-flex flex-column gap-3">
+        @foreach (var work in myWorks)
+        {
+            <div class="card">
+                <div class="card-body">
+                    <h5>@work.Title</h5>
+
+                    <div class="text-muted mb-2">
+                        Тема: @work.TopicLine
+                    </div>
+
+                    <pre style="white-space: pre-wrap">@work.Text</pre>
+
+                    <div class="mt-2">
+                        <strong>Статус:</strong> @ContestWorkService.GetStatusText(work)
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+@code {
+    [Parameter]
+    public int ContestId { get; set; }
+
+    private List<ContestTopic> topics = new();
+    private List<ContestWork> myWorks = new();
+
+    private int selectedTopicId;
+    private string title = "";
+    private string text = "";
+
+    private string? userId;
+    private string? errorMessage;
+    private string? successMessage;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+
+        userId = authState.User
+            .FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)
+            ?.Value;
+
+        await LoadMyWorksAsync();
+        await LoadTopicsAsync();
+    }
+
+    private async Task SubmitAsync()
+    {
+        errorMessage = null;
+        successMessage = null;
+
+        try
+        {
+            if (string.IsNullOrWhiteSpace(userId))
+                throw new InvalidOperationException("Не удалось определить пользователя.");
+
+            if (selectedTopicId == 0)
+                throw new InvalidOperationException("Выберите тему конкурса.");
+
+            if (string.IsNullOrWhiteSpace(title))
+                throw new InvalidOperationException("Введите название работы.");
+
+            if (string.IsNullOrWhiteSpace(text))
+                throw new InvalidOperationException("Введите текст работы.");
+
+            await ContestWorkService.SubmitWorkAsync(ContestId, userId, selectedTopicId, title, text);
+
+            title = "";
+            text = "";
+            selectedTopicId = 0;
+
+            successMessage = "Работа отправлена. Статус: принято на модерацию.";
+
+            await LoadMyWorksAsync();
+            await LoadTopicsAsync();
+        }
+        catch (Exception ex)
+        {
+            errorMessage = ex.Message;
+        }
+    }
+
+    private async Task LoadTopicsAsync()
+    {
+        var contest = await PoetryContestService.GetByIdAsync(ContestId);
+
+        if (contest == null)
+        {
+            topics = new List<ContestTopic>();
+            return;
+        }
+
+        var usedTopicLines = myWorks
+            .Where(x => x.Status != ContestWorkStatus.Rejected)
+            .Select(x => x.TopicLine)
+            .ToHashSet();
+
+        topics = contest.Topics
+            .Where(x => x.IsActive && !usedTopicLines.Contains(x.TopicText))
+            .OrderBy(x => x.SortOrder)
+            .ToList();
+    }
+
+    private async Task LoadMyWorksAsync()
+    {
+        if (string.IsNullOrWhiteSpace(userId))
+        {
+            myWorks = new List<ContestWork>();
+            return;
+        }
+
+        myWorks = await ContestWorkService.GetAuthorWorksAsync(ContestId, userId);
+    }
+}

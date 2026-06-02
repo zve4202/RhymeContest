@@ -1,0 +1,56 @@
+﻿@* Components/Pages/ContestResults.razor *@
+@page "/contest/{ContestId:int}/results"
+
+@using RhymeContest.Services
+@inject ContestResultService ContestResultService
+
+<h3>Итоги конкурса</h3>
+
+@if (results == null)
+{
+    <p>Загрузка...</p>
+}
+else if (results.Count == 0)
+{
+    <p>Результатов пока нет.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Место</th>
+                <th>№ работы</th>
+                <th>Название</th>
+                <th>Тема</th>
+                <th>Баллы</th>
+                <th>Голосов</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in results)
+            {
+                <tr>
+                    <td>@item.Place</td>
+                    <td>@item.WorkNumber</td>
+                    <td>@item.WorkTitle</td>
+                    <td>@item.TopicLine</td>
+                    <td>@item.Score</td>
+                    <td>@item.VotesCount</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    [Parameter]
+    public int ContestId { get; set; }
+
+    private List<ContestResultItem>? results;
+
+    protected override async Task OnInitializedAsync()
+    {
+        results = await ContestResultService.CalculateResultsAsync(ContestId);
+    }
+}

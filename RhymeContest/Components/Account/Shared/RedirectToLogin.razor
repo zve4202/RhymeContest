@@ -1,0 +1,21 @@
+@* Components/Account/Shared/RedirectToLogin.razor *@
+@inject NavigationManager NavigationManager
+
+@code {
+    [SupplyParameterFromQuery(Name = "toggledSidebar")]
+    public bool ToggledSidebar { get; set; }
+
+    protected override void OnInitialized()
+    {
+        var uri = new Uri(NavigationManager.Uri);
+
+        if (uri.AbsolutePath.StartsWith("/Account/Login", StringComparison.OrdinalIgnoreCase))
+            return;
+
+        var relativeUrl = uri.PathAndQuery;
+
+        NavigationManager.NavigateTo(
+            $"Account/Login?toggledSidebar={ToggledSidebar}&returnUrl={Uri.EscapeDataString(relativeUrl)}",
+            forceLoad: false);
+    }
+}

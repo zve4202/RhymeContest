@@ -1,0 +1,148 @@
+﻿@* Components/Pages/ContestWorkModeration.razor *@
+@page "/contest/{ContestId:int}/moderation"
+
+@using Microsoft.AspNetCore.Components.Authorization
+@using RhymeContest.Data.Entities
+@using RhymeContest.Services
+@inject ContestWorkService ContestWorkService
+@inject AuthenticationStateProvider AuthenticationStateProvider
+
+<h3>Модерация работ</h3>
+
+@if (!string.IsNullOrWhiteSpace(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+@if (!string.IsNullOrWhiteSpace(successMessage))
+{
+    <div class="alert alert-success">@successMessage</div>
+}
+
+@if (works.Count == 0)
+{
+    <p>Работ пока нет.</p>
+}
+else
+{
+    @foreach (var work in works)
+    {
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5>@work.Title</h5>
+
+                <div class="text-muted">
+                    Тема: @work.TopicLine
+                </div>
+
+                <div class="text-muted">
+                    Автор: @work.Author?.UserName
+                </div>
+
+                <pre style="white-space: pre-wrap">@work.Text</pre>
+
+                <p>
+                    <strong>Статус:</strong> @ContestWorkService.GetStatusText(work)
+                </p>
+
+                @if (work.Status == ContestWorkStatus.PendingModeration)
+                {
+                    <button class="btn btn-success me-2" @onclick="() => PublishAsync(work.Id)">
+                        Выставить в конкурс
+                    </button>
+
+                    <div class="mt-3">
+                        <input class="form-control mb-2"
+                               placeholder="Причина отклонения"
+                               @bind="rejectionReasons[work.Id]" />
+
+                        <button class="btn btn-danger" @onclick="() => RejectAsync(work.Id)">
+                            Отклонить
+                        </button>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+}
+
+@code {
+    [Parameter]
+    public int ContestId { get; set; }
+
+    private List<ContestWork> works = new();
+    private Dictionary<int, string> rejectionReasons = new();
+
+    private string? moderatorId;
+    private string? errorMessage;
+    private string? successMessage;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+
+        moderatorId = authState.User
+            .FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)
+            ?.Value;
+
+        await LoadAsync();
+    }
+
+    private async Task LoadAsync()
+    {
+        works = await ContestWorkService.GetModerationWorksAsync(ContestId);
+
+        foreach (var work in works)
+        {
+            rejectionReasons.TryAdd(work.Id, "");
+        }
+    }
+
+    private async Task PublishAsync(int workId)
+    {
+        errorMessage = null;
+        successMessage = null;
+
+        try
+        {
+            if (string.IsNullOrWhiteSpace(moderatorId))
+                throw new InvalidOperationException("Не удалось определить ведущего.");
+
+            await ContestWorkService.PublishWorkAsync(workId, moderatorId);
+
+            successMessage = "Работа выставлена в конкурс.";
+
+            await LoadAsync();
+        }
+        catch (Exception ex)
+        {
+            errorMessage = ex.Message;
+        }
+    }
+
+    private async Task RejectAsync(int workId)
+    {
+        errorMessage = null;
+        successMessage = null;
+
+        try
+        {
+            if (string.IsNullOrWhiteSpace(moderatorId))
+                throw new InvalidOperationException("Не удалось определить ведущего.");
+
+            var reason = rejectionReasons.TryGetValue(workId, out var value)
+                ? value
+                : "";
+
+            await ContestWorkService.RejectWorkAsync(workId, moderatorId, reason);
+
+            successMessage = "Работа отклонена.";
+
+            await LoadAsync();
+        }
+        catch (Exception ex)
+        {
+            errorMessage = ex.Message;
+        }
+    }
+}

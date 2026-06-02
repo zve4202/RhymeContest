@@ -1,0 +1,59 @@
+﻿@page "/Account/Manage/GenerateRecoveryCodes"
+
+@using Microsoft.AspNetCore.Identity
+@using RhymeContest.Data
+
+@inject UserManager<ApplicationUser> UserManager
+@inject IdentityUserAccessor UserAccessor
+@inject IdentityRedirectManager RedirectManager
+@inject ILogger<GenerateRecoveryCodes> Logger
+
+<PageTitle>Генерируйте коды восстановления с помощью двухфакторной аутентификации (2FA)</PageTitle>
+
+@if(recoveryCodes is not null) {
+    <ShowRecoveryCodes RecoveryCodes="recoveryCodes.ToArray()" StatusMessage="@message" />
+} else {
+    <div class="title title-secondary">
+        <div class="title-content-text-secondary">Генерируйте коды восстановления с помощью двухфакторной аутентификации (2FA)</div>
+    </div>
+    <div class="manage-content">
+        <div>Храните эти коды в надежном месте.</div>
+        <div>Если вы потеряете свое устройство и у вас не будет кодов для восстановления, вы потеряете доступ к своей учетной записи.</div>
+        <div>
+            Создание новых кодов восстановления не изменяет ключи, используемые в приложениях для проверки подлинности. Если вы хотите изменить ключ
+, используемый в приложении для проверки подлинности, вам следует <a href="Account/Manage/ResetAuthenticator">сбросьте свои ключи аутентификации.</a>
+        </div>
+        <div class="block-content">
+            <form @formname="generate-recovery-codes" @onsubmit="OnSubmitAsync" method="post">
+                <AntiforgeryToken />
+                <DxButton SubmitFormOnClick="true" Text="Генерировать коды восстановления" CssClass="w-100"></DxButton>
+            </form>
+        </div>
+    </div>
+}
+
+@code {
+    private string? message;
+    private ApplicationUser user = default!;
+    private IEnumerable<string>? recoveryCodes;
+
+    [CascadingParameter]
+    private HttpContext HttpContext { get; set; } = default!;
+
+    protected override async Task OnInitializedAsync() {
+        user = await UserAccessor.GetRequiredUserAsync(HttpContext);
+
+        var isTwoFactorEnabled = await UserManager.GetTwoFactorEnabledAsync(user);
+        if(!isTwoFactorEnabled) {
+            throw new InvalidOperationException("Не удается сгенерировать коды восстановления для пользователя, поскольку у него не включена функция 2FA.");
+        }
+    }
+
+    private async Task OnSubmitAsync() {
+        var userId = await UserManager.GetUserIdAsync(user);
+        recoveryCodes = await UserManager.GenerateNewTwoFactorRecoveryCodesAsync(user, 10);
+        message = "Вы сгенерировали новые коды восстановления.";
+
+        Logger.LogInformation("User with ID '{UserId}' has generated new 2FA recovery codes.", userId);
+    }
+}

@@ -1,0 +1,53 @@
+﻿@* PoetryContests *@
+@page "/contests"
+
+@using RhymeContest.Data.Entities
+@using RhymeContest.Services
+@inject PoetryContestService PoetryContestService
+
+<PageTitle>Конкурсы стихов</PageTitle>
+
+<h3>Конкурсы стихов</h3>
+
+@if (contests == null)
+{
+    <p>Загрузка...</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>№</th>
+                <th>Название</th>
+                <th>Стадия</th>
+                <th>Открыт</th>
+                <th>Приём до</th>
+                <th>Голосование до</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var contest in contests)
+            {
+                <tr>
+                    <td>@contest.ContestNumber</td>
+                    <td>@contest.Title</td>
+                    <td>@contest.Status</td>
+                    <td>@contest.BeginAtUtc</td>
+                    <td>@contest.SubmissionEndsAtUtc</td>
+                    <td>@contest.VotingEndsAtUtc</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<PoetryContest>? contests;
+
+
+    protected override async Task OnInitializedAsync()
+    {
+        contests = await PoetryContestService.GetAllAsync();
+    }
+}

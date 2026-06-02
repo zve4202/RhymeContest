@@ -1,0 +1,34 @@
+﻿@page "/Account/Manage/PersonalData"
+
+@inject IdentityUserAccessor UserAccessor
+
+<PageTitle>личные данные</PageTitle>
+
+<StatusMessage />
+<div class="title title-secondary">
+    <div class="title-content-text-secondary">личные данные</div>
+</div>
+<div>Ваша учетная запись содержит персональные данные, которые вы нам предоставили. На этой странице вы можете загрузить или удалить эти данные.</div>
+<div>
+    <strong>Удаление этих данных приведет к необратимому удалению вашей учетной записи, и восстановить ее будет невозможно.</strong>
+</div>
+<div class="block-content">
+    <div class="button-group">
+        <form action="Account/Manage/DownloadPersonalData" method="post" class="w-100">
+            <AntiforgeryToken />
+            <DxButton SubmitFormOnClick="true" CssClass="w-100" Text="Download"></DxButton>
+        </form>
+        <NavLink href="Account/Manage/DeletePersonalData" class="button-link w-100">
+            <DxButton CssClass="w-100" Text="Delete" RenderStyleMode="ButtonRenderStyleMode.Outline" RenderStyle="ButtonRenderStyle.Danger"></DxButton>    
+        </NavLink>
+    </div>
+</div>
+
+@code {
+    [CascadingParameter]
+    private HttpContext HttpContext { get; set; } = default!;
+
+    protected override async Task OnInitializedAsync() {
+        _ = await UserAccessor.GetRequiredUserAsync(HttpContext);
+    }
+}

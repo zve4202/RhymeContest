@@ -1,0 +1,49 @@
+﻿@page "/Account/Manage/ResetAuthenticator"
+
+@using Microsoft.AspNetCore.Identity
+@using RhymeContest.Data
+
+@inject UserManager<ApplicationUser> UserManager
+@inject SignInManager<ApplicationUser> SignInManager
+@inject IdentityUserAccessor UserAccessor
+@inject IdentityRedirectManager RedirectManager
+@inject ILogger<ResetAuthenticator> Logger
+
+<PageTitle>Сброс ключа аутентификации</PageTitle>
+
+<StatusMessage />
+<div class="title title-secondary">
+    <div class="title-content-text-secondary">Сброс ключа аутентификации</div>
+</div>
+<span>Если вы сбросите свой ключ аутентификации, ваше приложение аутентификации не будет работать до тех пор, пока вы не перенастроите его.</span>
+<span>
+    Этот процесс отключает 2FA до тех пор, пока вы не подтвердите свое приложение authenticator.
+    Если вы не завершите настройку приложения authenticator, вы можете потерять доступ к своей учетной записи.
+</span>
+<div class="block-content">
+    <form @formname="reset-authenticator" @onsubmit="OnSubmitAsync" method="post">
+        <AntiforgeryToken />
+        <DxButton CssClass="w-100" Text="Сброс ключа аутентификации" RenderStyle="ButtonRenderStyle.Danger" SubmitFormOnClick="true"></DxButton>
+    </form>
+</div>
+
+@code {
+    [CascadingParameter]
+    private HttpContext HttpContext { get; set; } = default!;
+
+    private async Task OnSubmitAsync()
+    {
+        var user = await UserAccessor.GetRequiredUserAsync(HttpContext);
+        await UserManager.SetTwoFactorEnabledAsync(user, false);
+        await UserManager.ResetAuthenticatorKeyAsync(user);
+        var userId = await UserManager.GetUserIdAsync(user);
+        Logger.LogInformation("User with ID '{UserId}' has reset their authentication app key.", userId);
+
+        await SignInManager.RefreshSignInAsync(user);
+
+        RedirectManager.RedirectToWithStatus(
+            "Account/Manage/EnableAuthenticator",
+            "Your authenticator app key has been reset, you will need to configure your authenticator app using the new key.",
+            HttpContext);
+    }
+}

@@ -1,0 +1,35 @@
+@* PoetryContest\Components\App.razor *@
+@* Components/App.razor *@
+@using Microsoft.AspNetCore.Mvc.ViewFeatures
+@using RhymeContest.Services
+@inject IFileVersionProvider FileVersionProvider
+@inject DxThemesService ThemesService
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="/" />
+
+    @DxResourceManager.RegisterTheme(ThemesService.ActiveTheme)
+
+    <link rel="stylesheet" href="@AppendVersion("bootstrap/bootstrap.min.css")" />
+    <link rel="stylesheet" href="@AppendVersion("app.css")" />
+    <link rel="stylesheet" href="@AppendVersion("RhymeContest.styles.css")" />
+
+    <HeadOutlet @rendermode="InteractiveServer" />
+</head>
+
+<body>
+    <Routes @rendermode="InteractiveServer" />
+
+    <script src="_framework/blazor.web.js"></script>
+    @DxResourceManager.RegisterScripts()
+</body>
+</html>
+
+@code {
+    private string AppendVersion(string path)
+        => FileVersionProvider.AddFileVersionToPath("/", path);
+}

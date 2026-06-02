@@ -1,0 +1,255 @@
+﻿@* Components/Pages/ContestVote.razor *@
+@page "/contest/{ContestId:int}/vote"
+
+@using Microsoft.AspNetCore.Components.Authorization
+@using RhymeContest.Data.Entities
+@using RhymeContest.Services
+
+@inject PoetryContestService PoetryContestService
+@inject ContestVotingService ContestVotingService
+@inject AuthenticationStateProvider AuthenticationStateProvider
+
+<h3>Голосование</h3>
+
+@if (!string.IsNullOrWhiteSpace(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+@if (!string.IsNullOrWhiteSpace(successMessage))
+{
+    <div class="alert alert-success">@successMessage</div>
+}
+
+@if (contest == null)
+{
+    <p>Загрузка...</p>
+}
+else if (works.Count == 0)
+{
+    <p>Работ для голосования пока нет.</p>
+}
+else
+{
+    @foreach (var work in works)
+    {
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5>№ @work.Number. @work.Title</h5>
+
+                <div class="text-muted mb-2">
+                    Тема: @work.TopicLine
+                </div>
+
+                <pre style="white-space: pre-wrap">@work.Text</pre>
+
+                <label class="form-label">Оценка</label>
+
+                <select class="form-select"
+                        value="@GetSelectedValue(work.Id)"
+                        @onchange="e => OnScoreChanged(work.Id, e.Value?.ToString())"
+                        disabled="@IsReadOnly">
+                    <option value="">Без оценки</option>
+
+                    @foreach (var option in GetAvailableOptionsForWork(work.Id))
+                    {
+                        <option value="@option.Value">
+                            @option.Value — @option.Title
+                        </option>
+                    }
+                </select>
+            </div>
+        </div>
+    }
+
+    @if (!IsReadOnly)
+    {
+        <button class="btn btn-primary mt-3" @onclick="SubmitVoteAsync">
+            Отправить...
+        </button>
+    }
+    else
+    {
+        <div class="alert alert-info">
+            Голосование закрыто. Изменять оценки уже нельзя.
+        </div>
+    }
+}
+
+@code {
+    [Parameter]
+    public int ContestId { get; set; }
+
+    private PoetryContest? contest;
+    private List<ContestWork> works = new();
+    private List<ContestVoteOption> voteOptions = new();
+
+    private Dictionary<int, int?> selectedScores = new();
+
+    private string? userId;
+    private string? errorMessage;
+    private string? successMessage;
+
+    private bool IsReadOnly =>
+        contest == null ||
+        contest.Status != PoetryContestStatus.Voting ||
+        DateTime.UtcNow > contest.VotingEndsAtUtc;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+
+        userId = authState.User
+            .FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)
+            ?.Value;
+
+        await LoadAsync();
+    }
+
+    private async Task LoadAsync()
+    {
+        contest = await PoetryContestService.GetByIdAsync(ContestId);
+
+        if (contest == null)
+            return;
+
+        works = contest.Works
+            .Where(x => x.Status == ContestWorkStatus.Published && x.IsPublished)
+            .OrderBy(x => x.Number)
+            .ToList();
+
+        voteOptions = contest.VoteOptions
+            .OrderByDescending(x => x.Value)
+            .ToList();
+
+        foreach (var work in works)
+        {
+            selectedScores.TryAdd(work.Id, null);
+        }
+
+        if (!string.IsNullOrWhiteSpace(userId))
+        {
+            var savedVotes = await ContestVotingService.GetUserVoteValuesAsync(ContestId, userId);
+
+            foreach (var item in savedVotes)
+            {
+                selectedScores[item.Key] = item.Value;
+            }
+        }
+    }
+
+    private string GetSelectedValue(int workId)
+    {
+        return selectedScores.TryGetValue(workId, out var value) && value.HasValue
+            ? value.Value.ToString()
+            : "";
+    }
+
+    private void OnScoreChanged(int workId, string? value)
+    {
+        if (string.IsNullOrWhiteSpace(value))
+        {
+            selectedScores[workId] = null;
+        }
+        else if (int.TryParse(value, out var score))
+        {
+            selectedScores[workId] = score;
+        }
+
+        AutoFillDefaultScoresIfLimitedOptionsSpent();
+    }
+
+    private List<ContestVoteOption> GetAvailableOptionsForWork(int workId)
+    {
+        return voteOptions
+            .Where(option =>
+            {
+                if (option.MaxUsesPerVote == null)
+                    return true;
+
+                var selectedForCurrentWork =
+                    selectedScores.TryGetValue(workId, out var currentValue) &&
+                    currentValue == option.Value;
+
+                if (selectedForCurrentWork)
+                    return true;
+
+                var usedCount = selectedScores
+                    .Where(x => x.Key != workId)
+                    .Count(x => x.Value == option.Value);
+
+                return usedCount < option.MaxUsesPerVote.Value;
+            })
+            .OrderByDescending(x => x.Value)
+            .ToList();
+    }
+
+    private void AutoFillDefaultScoresIfLimitedOptionsSpent()
+    {
+        var limitedOptions = voteOptions
+            .Where(x => x.MaxUsesPerVote.HasValue)
+            .ToList();
+
+        if (!limitedOptions.Any())
+            return;
+
+        var allLimitedSpent = limitedOptions.All(option =>
+        {
+            var usedCount = selectedScores.Count(x => x.Value == option.Value);
+
+            return usedCount >= option.MaxUsesPerVote!.Value;
+        });
+
+        if (!allLimitedSpent)
+            return;
+
+        var defaultOption = voteOptions.FirstOrDefault(x => x.IsDefaultForRest);
+
+        if (defaultOption == null)
+            return;
+
+        foreach (var work in works)
+        {
+            if (!selectedScores.TryGetValue(work.Id, out var value) || value == null)
+            {
+                selectedScores[work.Id] = defaultOption.Value;
+            }
+        }
+    }
+
+    private async Task SubmitVoteAsync()
+    {
+        errorMessage = null;
+        successMessage = null;
+
+        try
+        {
+            if (string.IsNullOrWhiteSpace(userId))
+                throw new InvalidOperationException("Не удалось определить пользователя.");
+
+            AutoFillDefaultScoresIfLimitedOptionsSpent();
+
+            var items = selectedScores
+                .Where(x => x.Value.HasValue)
+                .Select(x => new VoteItemInput
+                {
+                    ContestWorkId = x.Key,
+                    Value = x.Value!.Value
+                })
+                .ToList();
+
+            await ContestVotingService.SubmitOrUpdateVoteAsync(
+                ContestId,
+                userId,
+                items);
+
+            successMessage = "Ваши оценки отправлены. До окончания голосования их можно изменить.";
+
+            await LoadAsync();
+        }
+        catch (Exception ex)
+        {
+            errorMessage = ex.Message;
+        }
+    }
+}

@@ -1,0 +1,65 @@
+@* \Components\Pages\Weather.razor *@
+@page "/weather"
+@rendermode InteractiveServer
+
+@using RhymeContest.Services
+@inject WeatherForecastService ForecastService
+
+<PageTitle>Погода</PageTitle>
+
+<h1>Погода</h1>
+
+@if (forecasts is null)
+{
+    <p>Загрузка...</p>
+}
+else
+{
+    if (location is not null)
+    {
+        <div class="mb-3">
+            <div>Местоположение: <strong>@location</strong></div>
+            @* <div><strong>IP:</strong> @location.Ip</div>
+            <div><strong>Координаты:</strong> @location.Latitude, @location.Longitude</div> *@
+        </div>
+    }
+
+    if (forecasts.Length == 0)
+    {
+        <div class="alert alert-warning" role="alert">
+            Не удалось загрузить прогноз погоды. Попробуйте обновить страницу позже.
+        </div>
+    }
+    else
+    {
+        <div class="d-flex flex-wrap w-100">
+            <DxGrid Data="@forecasts" FocusedRowEnabled="true" FocusedRowChanged="OnFocusedRowChanged"
+                    ColumnResizeMode="GridColumnResizeMode.NextColumn" TextWrapEnabled="false" VirtualScrollingEnabled="true" HighlightRowOnHover="true">
+                <Columns>
+                    <DxGridDataColumn FieldName="@nameof(WeatherForecast.Date)" Caption="Дата" Width="100" />
+                    <DxGridDataColumn FieldName="@nameof(WeatherForecast.TemperatureC)" Caption="Температура, &amp;amp;#176;C" Width="100" />
+                    <DxGridDataColumn FieldName="@nameof(WeatherForecast.TemperatureF)" Caption="Температура, &amp;amp;#176;F" Width="100" />
+                    <DxGridDataColumn FieldName="@nameof(WeatherForecast.Summary)" Caption="Описание" Width="100%" />
+                </Columns>
+            </DxGrid>
+        </div>
+
+    }
+}
+
+@code {
+    private WeatherForecast[]? forecasts;
+    private string location = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        forecasts = await ForecastService.GetForecastAsync(DateOnly.FromDateTime(DateTime.Now));
+        if (ForecastService.Location is not null)
+            location = await ForecastService.Location.DisplayName.TranslateAsync();
+        else
+            location = "Местоположение не определено...";
+    }
+    void OnFocusedRowChanged(GridFocusedRowChangedEventArgs e)
+    {
+    }
+}

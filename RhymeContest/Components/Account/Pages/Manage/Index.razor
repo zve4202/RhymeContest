@@ -1,0 +1,105 @@
+@* Components\Account\Pages\Manage\Index.razor *@
+@page "/Account/Manage"
+
+@using System.ComponentModel.DataAnnotations
+@using Microsoft.AspNetCore.Components.Authorization
+@using Microsoft.AspNetCore.Components.Web
+@using Microsoft.AspNetCore.Identity
+@using RhymeContest.Data
+
+@inject UserManager<ApplicationUser> UserManager
+@inject SignInManager<ApplicationUser> SignInManager
+@inject AuthenticationStateProvider AuthenticationStateProvider
+
+<PageTitle>Profile</PageTitle>
+
+@if (!isLoaded)
+{
+    <div class="block-content">
+        Профиль загрузки...
+    </div>
+}
+else
+{
+    <div class="block-content">
+        <StatusMessage Message="@message" />
+
+        <EditForm Model="@Input"
+                  OnValidSubmit="@OnValidSubmitAsync"
+                  Context="profileForm">
+            <DataAnnotationsValidator />
+            <ValidationSummary class="text-danger" role="alert" />
+
+            <DxFormLayout CaptionPosition="@CaptionPosition.Vertical">
+                <DxFormLayoutItem Caption="Username" ColSpanMd="12" BeginRow="true">
+                    <InteractiveServerTextBox Name="username"
+                                              Value="@username"
+                                              Enabled="false" />
+                </DxFormLayoutItem>
+
+                <DxFormLayoutItem Caption="Номер телефона" ColSpanMd="12" BeginRow="true">
+                    <InteractiveServerMaskedInput Name="PhoneNumber"
+                                                  @bind-Value="@Input.PhoneNumber"
+                                                  Mask="+7(999)000-0000" />
+                </DxFormLayoutItem>
+
+                <DxFormLayoutItem ColSpanMd="12" BeginRow="true">
+                    <DxButton CssClass="w-100"
+                              SubmitFormOnClick="true"
+                              Text="Save" />
+                </DxFormLayoutItem>
+            </DxFormLayout>
+        </EditForm>
+    </div>
+}
+
+@code {
+    private bool isLoaded;
+    private ApplicationUser user = default!;
+    private string? username;
+    private string? phoneNumber;
+    private string? message;
+
+    private InputModel Input { get; set; } = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+        var principal = authState.User;
+
+        user = await UserManager.GetUserAsync(principal)
+            ?? throw new InvalidOperationException("Не удается загрузить текущего пользователя.");
+
+        username = await UserManager.GetUserNameAsync(user);
+        phoneNumber = await UserManager.GetPhoneNumberAsync(user);
+
+        Input.PhoneNumber = phoneNumber;
+        isLoaded = true;
+    }
+
+    private async Task OnValidSubmitAsync()
+    {
+        if (Input.PhoneNumber != phoneNumber)
+        {
+            var result = await UserManager.SetPhoneNumberAsync(user, Input.PhoneNumber);
+
+            if (!result.Succeeded)
+            {
+                message = "Ошибка: Не удалось установить номер телефона.";
+                return;
+            }
+
+            phoneNumber = Input.PhoneNumber;
+        }
+
+        await SignInManager.RefreshSignInAsync(user);
+        message = "Ваш профиль был обновлен.";
+    }
+
+    private sealed class InputModel
+    {
+        [Phone]
+        [Display(Name = "Номер телефона")]
+        public string? PhoneNumber { get; set; }
+    }
+}
