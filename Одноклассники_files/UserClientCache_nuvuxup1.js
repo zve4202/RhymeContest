@@ -1,0 +1,5 @@
+define(["OK/utils/utils","jquery","OK/logger","OK/AjaxNavigationLog","OK/utils/screens"],function(O,L,_,j,y){
+var i = {};"use strict";var o=O.deferred(),d=[];function m(e){d.forEach(function(n){n(e)})}function s(e){o.resolve(e)}function c(e,n,a){o.promise.then(function(r){r.addListener(e,n,a)})}function f(e,n){o.promise.then(function(a){var r={};var t={"ui":e,"online":n||0};r[e]=t;a.updateUserCache(r);m([t])})}function u(e){o.promise.then(function(n){n.removeRefFromCache(e)})}function l(e){return new Promise(function(n,a){o.promise.then(function(r){var t=r.getFromUserCache(e);var h=t&&(t.online===1||t.online===4||t.online===5);if(h){n()}else{a()}})})}function v(e){d.push(e)}function g(e){var n=d.indexOf(e);if(n>-1){d.splice(n,1)}}var A={activate:s,listen:c,add:f,remove:u,ifOnline:l,registerOnAddListener:v,unregisterOnAddListener:g};i.activate=s;i.add=f;i.default=A;i.ifOnline=l;i.listen=c;i.registerOnAddListener=v;i.remove=u;i.unregisterOnAddListener=g;Object.defineProperty(i,"__esModule",{value:true})
+return i;
+});
+//# sourceMappingURL=UserClientCache_nuvuxup1.js.map

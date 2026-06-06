@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7420BD9F-4F44-41BF-B8FB-BB1EC4478ACF}|..\\..\\VS.Helper\\VS.Helper\\VS.Helper.csproj|e:\\cs\\26\\vs.helper\\vs.helper\\commands\\createcommentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7420BD9F-4F44-41BF-B8FB-BB1EC4478ACF}|..\\..\\VS.Helper\\VS.Helper\\VS.Helper.csproj|e:\\cs\\26\\vs.helper\\vs.helper\\vsextensionpackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8156E1B2-E813-DBAC-2065-2A265C3E2292}|RhymeContest.Blazor.Server\\RhymeContest.Blazor.Server.csproj|e:\\cs\\26\\rhymecontest.projects\\rhymecontest\\rhymecontest.blazor.server\\blazorapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8156E1B2-E813-DBAC-2065-2A265C3E2292}|RhymeContest.Blazor.Server\\RhymeContest.Blazor.Server.csproj|solutionrelative:rhymecontest.blazor.server\\blazorapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEC47AB-A616-D961-DC35-7B85AF79A890}|RhymeContest.Win\\RhymeContest.Win.csproj|e:\\cs\\26\\rhymecontest.projects\\rhymecontest\\rhymecontest.win\\images\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FDEC47AB-A616-D961-DC35-7B85AF79A890}|RhymeContest.Win\\RhymeContest.Win.csproj|solutionrelative:rhymecontest.win\\images\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateCommentCommand.cs",
+              "DocumentMoniker": "E:\\CS\\26\\VS.Helper\\VS.Helper\\Commands\\CreateCommentCommand.cs",
+              "RelativeDocumentMoniker": "..\\..\\VS.Helper\\VS.Helper\\Commands\\CreateCommentCommand.cs",
+              "ToolTip": "E:\\CS\\26\\VS.Helper\\VS.Helper\\Commands\\CreateCommentCommand.cs",
+              "RelativeToolTip": "..\\..\\VS.Helper\\VS.Helper\\Commands\\CreateCommentCommand.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:13:00.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VSExtensionPackage.cs",
+              "DocumentMoniker": "E:\\CS\\26\\VS.Helper\\VS.Helper\\VSExtensionPackage.cs",
+              "RelativeDocumentMoniker": "..\\..\\VS.Helper\\VS.Helper\\VSExtensionPackage.cs",
+              "ToolTip": "E:\\CS\\26\\VS.Helper\\VS.Helper\\VSExtensionPackage.cs",
+              "RelativeToolTip": "..\\..\\VS.Helper\\VS.Helper\\VSExtensionPackage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:12:38.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlazorApplication.cs",
+              "DocumentMoniker": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Blazor.Server\\BlazorApplication.cs",
+              "RelativeDocumentMoniker": "RhymeContest.Blazor.Server\\BlazorApplication.cs",
+              "ToolTip": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Blazor.Server\\BlazorApplication.cs",
+              "RelativeToolTip": "RhymeContest.Blazor.Server\\BlazorApplication.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:09:12.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReadMe.txt",
+              "DocumentMoniker": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Win\\Images\\ReadMe.txt",
+              "RelativeDocumentMoniker": "RhymeContest.Win\\Images\\ReadMe.txt",
+              "ToolTip": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Win\\Images\\ReadMe.txt",
+              "RelativeToolTip": "RhymeContest.Win\\Images\\ReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-06-05T07:05:20.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{9a8e8fad-eb2a-f9f6-abb1-1faa8d7fdec2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cfff3162-9c8d-4244-b0a7-e3b39a968b24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

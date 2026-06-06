@@ -1,0 +1,5 @@
+define(["OK/banners/bannerNew/utils/BannerCommon","OK/banners/bannerNew/utils/JSEvaluatorJs","OK/utils/environment","OK/cookie"],function(i,a,f,m){
+var l = {};"use strict";function o(t,n){if(!(t instanceof n)){throw new TypeError("Cannot call a class as a function")}}function s(t,n){for(var r=0;r<n.length;r++){var e=n[r];e.enumerable=e.enumerable||false;e.configurable=true;if("value"in e)e.writable=true;Object.defineProperty(t,e.key,e)}}function u(t,n,r){if(n)s(t.prototype,n);return t}var c=function(){function t(){var n=arguments.length>0&&arguments[0]!==void 0?arguments[0]:{};o(this,t);this.log=i.createLog("HtmlRendererJs");this.evaluator=new a.JSEvaluatorJs({onScriptError:n.onScriptError})}u(t,[{key:"setBannerPlace",value:function n(r,e){r.setAttribute(a.JSEvaluatorJs.JSPLACE_ATTR_NAME,"p"+e)}},{key:"setBannerHtml",value:function n(r,e){this.log("setBannerHtml",{el:r,html:e});r.innerHTML=e;this.evaluator.findAndEvalScripts(r)}}]);return t}();l.HtmlRendererJs=c
+return l;
+});
+//# sourceMappingURL=HtmlRendererJs_mcr7ltg3.js.map

@@ -1,0 +1,17 @@
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\tempInspect.GeneratedMSBuildEditorConfig.editorconfig
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\tempInspect.AssemblyInfoInputs.cache
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\tempInspect.AssemblyInfo.cs
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\tempInspect.csproj.CoreCompileInputs.cache
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\tempInspect.csproj.AssemblyReference.cache
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\bin\Release\net8.0\tempInspect.exe
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\bin\Release\net8.0\tempInspect.deps.json
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\bin\Release\net8.0\tempInspect.runtimeconfig.json
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\bin\Release\net8.0\tempInspect.dll
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\bin\Release\net8.0\tempInspect.pdb
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\bin\Release\net8.0\System.Reflection.MetadataLoadContext.dll
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\tempInsp.F4EDCE76.Up2Date
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\tempInspect.dll
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\refint\tempInspect.dll
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\tempInspect.pdb
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\tempInspect.genruntimeconfig.cache
+E:\CS\26\RhymeContest.Projects\RhymeContest\tempInspect\obj\Release\net8.0\ref\tempInspect.dll

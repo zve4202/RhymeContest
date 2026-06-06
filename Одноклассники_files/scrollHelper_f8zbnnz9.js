@@ -1,0 +1,5 @@
+define(["jquery"],function(h){
+var t = {};"use strict";function m(l){return l&&l.__esModule?l:{default:l}}var n=m(h);function c(l,o){var e=n.default(o);var r=n.default(l);var i=r.offset().top;var g=r.scrollTop();var d=r.height();var T=i+d;var v=e.height();var s=e.offset().top;if(s+v>T){r.scrollTop(g+s+v-i-d+5)}else if(s<i){r.scrollTop(g+s-i-5)}}function a(l){var o=n.default(l);var e=l.scrollHeight-o.scrollTop()-o.height();return e<=200}function f(l){var o=l.offsetHeight||0;var e=l.scrollHeight||0;return e>o}function u(l){var o=l.getBoundingClientRect().top+document.scrollingElement.scrollTop;var e=document.getElementById("topPanel");if(e){o-=e.offsetHeight}document.scrollingElement.scrollTo(0,o)}var p={scrollToVisible:c,scrollInLoadMoreDataPosition:a,isScrollingVisible:f,scrollIntoOKViewport:u};t.default=p;t.isScrollingVisible=f;t.scrollInLoadMoreDataPosition=a;t.scrollIntoOKViewport=u;t.scrollToVisible=c;Object.defineProperty(t,"__esModule",{value:true})
+return t;
+});
+//# sourceMappingURL=scrollHelper_f8zbnnz9.js.map

@@ -1,0 +1,5 @@
+define(["OK/BduiActionsResolver","OK/BduiEventBuses","OK/EventBus","OK/EventFactoryForEventBus","OK/ToastManager","OK/ToastManagerEventBuses"],function(d,b,m,D,M,O){
+var s = {};"use strict";var i={};var a=[];var f;function r(n,e){if(!isNaN(e)){var t=i[n];if(t&&t.count!==e){a.forEach(function(o){o.setCountInWidgets(n,e)});t.count=e}}}function E(n,e){a.forEach(function(t){t.setEnabled(n,e)})}function u(n,e){return e+"_"+n}function g(){return f}function B(n){f=n}function C(n,e,t){t=parseInt(t,10);d.updateCommentsCount(n,e,t);var o=u(n,e);var v=i[o];if(v&&!isNaN(t)){var c=v.count;if(typeof c==="number"&&!isNaN(c)){r(o,c+t)}}}function F(n,e,t){r(u(n,e),parseInt(t,10))}function _(n,e,t){E(u(n,e),t)}function p(n,e){var t=i[n];e=parseInt(e,10);if(!t){t=i[n]={counters:0,count:e}}t.counters+=1;r(n,e)}function I(n){var e=i[n];if(e){e.counters-=1;if(e.counters<1){delete i[n]}}}function N(n){a.push(n)}s.addListener=N;s.getOpenDiscussionFn=g;s.makeKey=u;s.registerCounter=p;s.setCount=F;s.setEnabled=_;s.setOpenDiscussionFn=B;s.unregisterCounter=I;s.updateCount=C
+return s;
+});
+//# sourceMappingURL=CommentWidgetsController_jn6wuqsn.js.map

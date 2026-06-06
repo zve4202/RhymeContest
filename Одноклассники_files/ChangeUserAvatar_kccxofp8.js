@@ -1,0 +1,5 @@
+define(["OK/HorizontalDotLoader","OK/PhotoPickerEventBuses","OK/utils/requireBlock","OK/EventBus","OK/EventFactoryForEventBus","OK/utils/utils","jquery","OK/logger","OK/AjaxNavigationLog","OK/utils/screens"],function(c,i,r,f,_,h,A,g,d,E){
+var o = {};"use strict";function v(t,n){if(!(t instanceof n)){throw new TypeError("Cannot call a class as a function")}}function s(t,n){for(var a=0;a<n.length;a++){var e=n[a];e.enumerable=e.enumerable||false;e.configurable=true;if("value"in e)e.writable=true;Object.defineProperty(t,e.key,e)}}function u(t,n,a){if(n)s(t.prototype,n);return t}var l=function(){function t(){v(this,t)}u(t,[{key:"activate",value:function n(a){r.activate(a);var e=this.loader=new c.HorizontalDotLoader;e.activate(a);a.addEventListener("click",e.show);i.SHOW_CHANGE_AVATAR.on(e.hide,this)}},{key:"deactivate",value:function n(a){var e=this.loader;a.removeEventListener("click",e.show);i.SHOW_CHANGE_AVATAR.off(e.hide);r.deactivate(a);e.deactivate(a)}}]);return t}();o.ChangeUserAvatar=l
+return o;
+});
+//# sourceMappingURL=ChangeUserAvatar_kccxofp8.js.map

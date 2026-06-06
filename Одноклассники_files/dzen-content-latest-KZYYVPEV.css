@@ -1,0 +1,85 @@
+/* dzen-content.css?file=../ui/components/Link/Link.styl */
+.dzen_content_link {
+  text-decoration: none;
+}
+.dzen_content_link:hover {
+  text-decoration: underline;
+}
+.dzen_content_link.dzen_content___primary {
+  color: var(--color_main);
+}
+.dzen_content_link.dzen_content___secondary {
+  color: var(--color_secondary);
+}
+.dzen_content_link.dzen_content___active {
+  color: var(--color_orange);
+}
+.dzen_content_link.dzen_content___black {
+  color: var(--color_main);
+}
+.dzen_content_link.dzen_content___white {
+  color: var(--color_white);
+}
+.dzen_content_link.dzen_content___orange {
+  color: var(--color_orange);
+  text-decoration: none;
+}
+.dzen_content_link.dzen_content___orange:hover {
+  color: var(--color_action_active_new);
+}
+.dzen_content_link.dzen_content___none {
+  text-decoration: none;
+  cursor: auto;
+}
+.dzen_content_link.dzen_content___none:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.dzen_content_link.dzen_content___no-text-decor,
+.dzen_content_link.dzen_content___no-text-decor:hover {
+  text-decoration: none;
+}
+
+/* dzen-content.css?file=../ui/components/Image/Image.styl */
+.dzen_content_image {
+  display: inline-block;
+}
+
+/* dzen-content.css?file=ui/dzen-content/components/DzenContentComponent.styl */
+.dzen_content_link2 {
+  display: block;
+  font-size: var(--fs-n);
+  line-height: 19px;
+}
+.dzen_content_link2:hover {
+  text-decoration: none;
+}
+.dzen_content_title {
+  font-weight: 600;
+}
+.dzen_content_text {
+  display: block;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 19px;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  max-height: 57px;
+  margin-top: 8px;
+}
+.dzen_content_image2 {
+  display: block;
+  margin-top: 12px;
+  max-width: 100%;
+  border-radius: 4px;
+}
+.dzen_content_more {
+  color: var(--color_secondary);
+  margin-top: 8px;
+}
+.dzen_content_more:hover {
+  color: var(--color_main);
+}
+/*# sourceMappingURL=dzen-content-latest-KZYYVPEV.css.map */

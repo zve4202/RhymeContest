@@ -1,0 +1,234 @@
+/* hobby-toast-manager.css?file=../ui/components/Button/ButtonClean.styl */
+.hobby_toast_manager_button-clean {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+}
+.hobby_toast_manager_button-clean:focus-visible {
+  outline: var(--focus-outline);
+}
+
+/* hobby-toast-manager.css?file=../ui/components/Icon/Icon.styl */
+.hobby_toast_manager_icon {
+  display: inline-block;
+}
+.hobby_toast_manager_icon > svg {
+  display: block;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___is-flipped {
+  transform: scaleX(-1);
+}
+.hobby_toast_manager_icon.hobby_toast_manager___margin-right {
+  margin-right: 4px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___margin-left {
+  margin-left: 4px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-8 {
+  width: 8px;
+  height: 8px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-10 {
+  width: 10px;
+  height: 10px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-12 {
+  width: 12px;
+  height: 12px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-16 {
+  width: 16px;
+  height: 16px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-18 {
+  width: 18px;
+  height: 18px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-20 {
+  width: 20px;
+  height: 20px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-24 {
+  width: 24px;
+  height: 24px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-26 {
+  width: 26px;
+  height: 26px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-28 {
+  width: 28px;
+  height: 28px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-32 {
+  width: 32px;
+  height: 32px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-36 {
+  width: 36px;
+  height: 36px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-40 {
+  width: 40px;
+  height: 40px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-44 {
+  width: 44px;
+  height: 44px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-48 {
+  width: 48px;
+  height: 48px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-54 {
+  width: 54px;
+  height: 54px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-56 {
+  width: 56px;
+  height: 56px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-60 {
+  width: 60px;
+  height: 60px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-64 {
+  width: 64px;
+  height: 64px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-80 {
+  width: 80px;
+  height: 80px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-96 {
+  width: 96px;
+  height: 96px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-100 {
+  width: 100px;
+  height: 100px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-120 {
+  width: 120px;
+  height: 120px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-128 {
+  width: 128px;
+  height: 128px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-132 {
+  width: 132px;
+  height: 132px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-144 {
+  width: 144px;
+  height: 144px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-152 {
+  width: 152px;
+  height: 152px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-160 {
+  width: 160px;
+  height: 160px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-176 {
+  width: 176px;
+  height: 176px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-208 {
+  width: 208px;
+  height: 208px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-240 {
+  width: 240px;
+  height: 240px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-288 {
+  width: 288px;
+  height: 288px;
+}
+.hobby_toast_manager_icon.hobby_toast_manager___size-full {
+  width: 100%;
+  height: 100%;
+}
+.svg-fill {
+  fill: currentColor;
+}
+.svg-stroke {
+  stroke: currentColor;
+}
+
+/* hobby-toast-manager.css?file=../ui/components/Toast/Toast.styl */
+.hobby_toast_manager_toast {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--fs-n);
+  line-height: 19px;
+  position: fixed;
+  z-index: 3200;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  justify-content: space-between;
+  box-sizing: border-box;
+  max-width: 450px;
+  min-height: 48px;
+  margin: 0 auto;
+  padding: 16px;
+  border-radius: 8px;
+  color: var(--color_white);
+  background-color: var(--color_black-08);
+  box-shadow: var(--box-shadow_card);
+  opacity: 0;
+}
+.hobby_toast_manager_toast.hobby_toast_manager___stretch-content {
+  width: fit-content;
+  padding: 16px 24px;
+}
+.hobby_toast_manager_toast.hobby_toast_manager___transition-entering,
+.hobby_toast_manager_toast.hobby_toast_manager___transition-entered {
+  animation: hobby_toast_manager_show .3s ease-out forwards;
+}
+.hobby_toast_manager_toast.hobby_toast_manager___transition-exiting {
+  animation: hobby_toast_manager_hide .3s ease-in;
+}
+.hobby_toast_manager_toast.hobby_toast_manager___transition-exited {
+  visibility: hidden;
+  opacity: 0;
+}
+.hobby_toast_manager_button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hobby_toast_manager_icon2 {
+  padding-left: 8px;
+  color: var(--color_gray-4);
+}
+.hobby_toast_manager_icon2.hobby_toast_manager___stretch-content {
+  color: #ffffffa3;
+  padding-left: 0;
+  margin-left: 16px;
+}
+@keyframes hobby_toast_manager_show {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes hobby_toast_manager_hide {
+  0% {
+    opacity: 1;
+  }
+}
+/*# sourceMappingURL=hobby-toast-manager-latest-4PYLLFXR.css.map */

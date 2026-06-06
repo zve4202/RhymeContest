@@ -1,0 +1,5 @@
+define(["OK/LayoutEventBuses","OK/EventBus","OK/EventFactoryForEventBus"],function(r,E,y){
+var u = {};"use strict";function v(t,n){if(!(t instanceof n)){throw new TypeError("Cannot call a class as a function")}}function c(t,n){for(var e=0;e<n.length;e++){var l=n[e];l.enumerable=l.enumerable||false;l.configurable=true;if("value"in l)l.writable=true;Object.defineProperty(t,l.key,l)}}function o(t,n,e){if(n)c(t.prototype,n);return t}var s=function(){function t(n,e){var l=this;v(this,t);this.overlayElement=null;this.menuElement=null;this.overlayClickHandler=function(f){var a;var i=f.target;if(i&&((a=l.menuElement)==null?void 0:a.contains(i))){return}r.CLOSE_NAVIGATION_MENU.emit(null)};this.overlayElement=e;this.menuElement=e.querySelector(".layout-aside")}o(t,[{key:"activate",value:function n(){var e;(e=this.overlayElement)==null?void 0:e.addEventListener("click",this.overlayClickHandler)}},{key:"deactivate",value:function n(){var e;(e=this.overlayElement)==null?void 0:e.removeEventListener("click",this.overlayClickHandler);this.overlayElement=null;this.menuElement=null}}]);return t}();u.AsideBlock=s
+return u;
+});
+//# sourceMappingURL=AsideBlock_gi484ocg.js.map

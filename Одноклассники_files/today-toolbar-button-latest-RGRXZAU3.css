@@ -1,0 +1,87 @@
+/* today-toolbar-button.css?file=components/ToolbarButton/ToolbarButton.styl */
+.today_toolbar_button_counter {
+  position: absolute;
+  top: 7px;
+  right: 5px;
+}
+.today_toolbar_button_button {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+}
+.today_toolbar_button_button:focus-visible {
+  outline: var(--focus-outline);
+}
+.today_toolbar_button_button:hover {
+  background: var(--color_main-004);
+}
+
+/* today-toolbar-button.css?file=components/TodayTooltip/TodayTooltip.styl */
+.today_toolbar_button_tooltip2 {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  position: relative;
+  padding: 12px 16px;
+  border-radius: 16px 0 16px 16px;
+  background: var(--color_blue);
+}
+.today_toolbar_button_tooltip2 .today-tooltip-tip {
+  position: absolute;
+  top: -4px;
+  right: 0;
+  fill: var(--color_blue);
+}
+.today_toolbar_button_close-button-colors {
+  --button-custom-text-color: #fff;
+  --button-custom-background-color: transparent;
+}
+.today_toolbar_button_open-button-w {
+  margin-left: 12px;
+}
+.today_toolbar_button_close-button-w {
+  margin-left: 8px;
+}
+.today_toolbar_button_text {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #fff;
+}
+
+/* today-toolbar-button.css?file=components/TodayToolbarButton/TodayToolbarButton.styl */
+.today_toolbar_button_wrapper {
+  position: relative;
+}
+.today_toolbar_button_tooltip {
+  position: absolute;
+  top: 100%;
+  right: 50%;
+  padding-top: 10px;
+  max-width: calc(100vw - 32px);
+  z-index: 1;
+  transition: opacity .3s ease, visibility .3s ease;
+}
+.today_toolbar_button_tooltip.today_toolbar_button___on-hover,
+.today_toolbar_button_tooltip.today_toolbar_button___force-hide {
+  visibility: hidden;
+  opacity: 0;
+}
+.today_toolbar_button_wrapper:hover .today_toolbar_button_tooltip:not(.today_toolbar_button___force-hide).today_toolbar_button___on-hover {
+  visibility: visible;
+  opacity: 1;
+}
+/*# sourceMappingURL=today-toolbar-button-latest-RGRXZAU3.css.map */

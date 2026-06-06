@@ -1,0 +1,644 @@
+/* portlet-friends.css?file=../ui/components/Link/Link.styl */
+.portlet_friends_link {
+  text-decoration: none;
+}
+.portlet_friends_link:hover {
+  text-decoration: underline;
+}
+.portlet_friends_link.portlet_friends___primary {
+  color: var(--color_main);
+}
+.portlet_friends_link.portlet_friends___secondary {
+  color: var(--color_secondary);
+}
+.portlet_friends_link.portlet_friends___active {
+  color: var(--color_orange);
+}
+.portlet_friends_link.portlet_friends___black {
+  color: var(--color_main);
+}
+.portlet_friends_link.portlet_friends___white {
+  color: var(--color_white);
+}
+.portlet_friends_link.portlet_friends___orange {
+  color: var(--color_orange);
+  text-decoration: none;
+}
+.portlet_friends_link.portlet_friends___orange:hover {
+  color: var(--color_action_active_new);
+}
+.portlet_friends_link.portlet_friends___none {
+  text-decoration: none;
+  cursor: auto;
+}
+.portlet_friends_link.portlet_friends___none:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.portlet_friends_link.portlet_friends___no-text-decor,
+.portlet_friends_link.portlet_friends___no-text-decor:hover {
+  text-decoration: none;
+}
+
+/* portlet-friends.css?file=common/PortletLayout/PortletLayout.styl */
+.portlet_friends_portlet-layout {
+  margin-bottom: 1px;
+  border-radius: 4px 4px 0 0;
+  background-color: var(--color_surface);
+}
+:root .layout-main.__more-rounded-islands .portlet_friends_portlet-layout,
+:root .layout-main.__more-rounded-islands + .layout-right-column .portlet_friends_portlet-layout {
+  border-radius: 16px 16px 0 0;
+}
+:root .layout-main.__more-rounded-islands.__islands-with-20px-border-radius .portlet_friends_portlet-layout,
+:root .layout-main.__more-rounded-islands.__islands-with-20px-border-radius + .layout-right-column .portlet_friends_portlet-layout {
+  border-radius: 20px 20px 0 0;
+}
+.portlet_friends_portlet-layout.portlet_friends___all-corners-rounded {
+  border-radius: 20px !important;
+}
+.portlet_friends_header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 16px 16px 0;
+  color: inherit;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+}
+.portlet_friends_header.portlet_friends___tiny-padding {
+  padding: 16px 12px 0;
+}
+.portlet_friends_content {
+  padding: 16px;
+}
+.portlet_friends_content.portlet_friends___tiny-padding {
+  padding: 16px 12px;
+}
+h3.portlet_friends___clear {
+  all: unset;
+}
+
+/* portlet-friends.css?file=../ui/components/Icon/Icon.styl */
+.portlet_friends_icon {
+  display: inline-block;
+}
+.portlet_friends_icon > svg {
+  display: block;
+}
+.portlet_friends_icon.portlet_friends___is-flipped {
+  transform: scaleX(-1);
+}
+.portlet_friends_icon.portlet_friends___margin-right {
+  margin-right: 4px;
+}
+.portlet_friends_icon.portlet_friends___margin-left {
+  margin-left: 4px;
+}
+.portlet_friends_icon.portlet_friends___size-8 {
+  width: 8px;
+  height: 8px;
+}
+.portlet_friends_icon.portlet_friends___size-10 {
+  width: 10px;
+  height: 10px;
+}
+.portlet_friends_icon.portlet_friends___size-12 {
+  width: 12px;
+  height: 12px;
+}
+.portlet_friends_icon.portlet_friends___size-16 {
+  width: 16px;
+  height: 16px;
+}
+.portlet_friends_icon.portlet_friends___size-18 {
+  width: 18px;
+  height: 18px;
+}
+.portlet_friends_icon.portlet_friends___size-20 {
+  width: 20px;
+  height: 20px;
+}
+.portlet_friends_icon.portlet_friends___size-24 {
+  width: 24px;
+  height: 24px;
+}
+.portlet_friends_icon.portlet_friends___size-26 {
+  width: 26px;
+  height: 26px;
+}
+.portlet_friends_icon.portlet_friends___size-28 {
+  width: 28px;
+  height: 28px;
+}
+.portlet_friends_icon.portlet_friends___size-32 {
+  width: 32px;
+  height: 32px;
+}
+.portlet_friends_icon.portlet_friends___size-36 {
+  width: 36px;
+  height: 36px;
+}
+.portlet_friends_icon.portlet_friends___size-40 {
+  width: 40px;
+  height: 40px;
+}
+.portlet_friends_icon.portlet_friends___size-44 {
+  width: 44px;
+  height: 44px;
+}
+.portlet_friends_icon.portlet_friends___size-48 {
+  width: 48px;
+  height: 48px;
+}
+.portlet_friends_icon.portlet_friends___size-54 {
+  width: 54px;
+  height: 54px;
+}
+.portlet_friends_icon.portlet_friends___size-56 {
+  width: 56px;
+  height: 56px;
+}
+.portlet_friends_icon.portlet_friends___size-60 {
+  width: 60px;
+  height: 60px;
+}
+.portlet_friends_icon.portlet_friends___size-64 {
+  width: 64px;
+  height: 64px;
+}
+.portlet_friends_icon.portlet_friends___size-80 {
+  width: 80px;
+  height: 80px;
+}
+.portlet_friends_icon.portlet_friends___size-96 {
+  width: 96px;
+  height: 96px;
+}
+.portlet_friends_icon.portlet_friends___size-100 {
+  width: 100px;
+  height: 100px;
+}
+.portlet_friends_icon.portlet_friends___size-120 {
+  width: 120px;
+  height: 120px;
+}
+.portlet_friends_icon.portlet_friends___size-128 {
+  width: 128px;
+  height: 128px;
+}
+.portlet_friends_icon.portlet_friends___size-132 {
+  width: 132px;
+  height: 132px;
+}
+.portlet_friends_icon.portlet_friends___size-144 {
+  width: 144px;
+  height: 144px;
+}
+.portlet_friends_icon.portlet_friends___size-152 {
+  width: 152px;
+  height: 152px;
+}
+.portlet_friends_icon.portlet_friends___size-160 {
+  width: 160px;
+  height: 160px;
+}
+.portlet_friends_icon.portlet_friends___size-176 {
+  width: 176px;
+  height: 176px;
+}
+.portlet_friends_icon.portlet_friends___size-208 {
+  width: 208px;
+  height: 208px;
+}
+.portlet_friends_icon.portlet_friends___size-240 {
+  width: 240px;
+  height: 240px;
+}
+.portlet_friends_icon.portlet_friends___size-288 {
+  width: 288px;
+  height: 288px;
+}
+.portlet_friends_icon.portlet_friends___size-full {
+  width: 100%;
+  height: 100%;
+}
+.svg-fill {
+  fill: currentColor;
+}
+.svg-stroke {
+  stroke: currentColor;
+}
+
+/* portlet-friends.css?file=../ui/components/Avatars/AvatarCore/AvatarCore.styl */
+.portlet_friends_avatar {
+  position: relative;
+  display: inline-block;
+  border-radius: 4px;
+  overflow: hidden;
+  background-position: 50% 50%;
+  background-size: cover;
+}
+.portlet_friends_avatar.portlet_friends___border:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: var(--delimiter_global);
+  border-radius: inherit;
+}
+.portlet_friends_avatar.portlet_friends___block {
+  display: block;
+}
+.portlet_friends_avatar.portlet_friends___trimmed {
+  border-radius: 8px;
+}
+.portlet_friends_avatar.portlet_friends___round {
+  border-radius: 50%;
+}
+.portlet_friends_avatar.portlet_friends___round:before {
+  border-radius: 50%;
+}
+.portlet_friends_avatar.portlet_friends___size-162 {
+  width: 16px;
+  height: 16px;
+}
+.portlet_friends_avatar.portlet_friends___size-202 {
+  width: 20px;
+  height: 20px;
+}
+.portlet_friends_avatar.portlet_friends___size-242 {
+  width: 24px;
+  height: 24px;
+}
+.portlet_friends_avatar.portlet_friends___size-282 {
+  width: 28px;
+  height: 28px;
+}
+.portlet_friends_avatar.portlet_friends___size-322 {
+  width: 32px;
+  height: 32px;
+}
+.portlet_friends_avatar.portlet_friends___size-362 {
+  width: 36px;
+  height: 36px;
+}
+.portlet_friends_avatar.portlet_friends___size-402 {
+  width: 40px;
+  height: 40px;
+}
+.portlet_friends_avatar.portlet_friends___size-442 {
+  width: 44px;
+  height: 44px;
+}
+.portlet_friends_avatar.portlet_friends___size-482 {
+  width: 48px;
+  height: 48px;
+}
+.portlet_friends_avatar.portlet_friends___size-562 {
+  width: 56px;
+  height: 56px;
+}
+.portlet_friends_avatar.portlet_friends___size-642 {
+  width: 64px;
+  height: 64px;
+}
+.portlet_friends_avatar.portlet_friends___size-802 {
+  width: 80px;
+  height: 80px;
+}
+.portlet_friends_avatar.portlet_friends___size-962 {
+  width: 96px;
+  height: 96px;
+}
+.portlet_friends_avatar.portlet_friends___size-1282 {
+  width: 128px;
+  height: 128px;
+}
+.portlet_friends_avatar.portlet_friends___size-1442 {
+  width: 144px;
+  height: 144px;
+}
+.portlet_friends_avatar.portlet_friends___size-1522 {
+  width: 152px;
+  height: 152px;
+}
+.portlet_friends_avatar.portlet_friends___size-1602 {
+  width: 160px;
+  height: 160px;
+}
+.portlet_friends_avatar.portlet_friends___size-1762 {
+  width: 176px;
+  height: 176px;
+}
+.portlet_friends_avatar.portlet_friends___size-2082 {
+  width: 208px;
+  height: 208px;
+}
+.portlet_friends_avatar.portlet_friends___size-2402 {
+  width: 240px;
+  height: 240px;
+}
+.portlet_friends_avatar.portlet_friends___size-2882 {
+  width: 288px;
+  height: 288px;
+}
+.portlet_friends_img {
+  display: block;
+}
+
+/* portlet-friends.css?file=../ui/components/UserOnlineStatus/UserOnlineStatus.styl */
+.portlet_friends_user-online-status {
+  position: absolute;
+  bottom: -2px;
+  left: -2px;
+  display: inline-block;
+}
+.portlet_friends_user-online-status.portlet_friends___web {
+  width: 8px;
+  height: 8px;
+  border: 2px solid var(--color_surface);
+  border-radius: 50%;
+  background-color: var(--color_orange);
+}
+.portlet_friends_user-online-status.portlet_friends___mob {
+  width: 10px;
+  height: 12px;
+  border-bottom: 1px solid var(--color_surface);
+  border-radius: 2px;
+  color: var(--color_orange);
+  background-color: var(--color_surface);
+}
+.portlet_friends_icon2 {
+  display: block;
+  margin: 0 -1px;
+}
+
+/* portlet-friends.css?file=../ui/components/Card/Card.styl */
+.portlet_friends_card2 {
+  display: flex;
+  flex-direction: column;
+}
+.portlet_friends_card2.portlet_friends___h {
+  flex-direction: row;
+}
+
+/* portlet-friends.css?file=../ui/components/Card/CardCaption.styl */
+.portlet_friends_card-caption {
+  display: block;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  max-height: 36px;
+  margin-bottom: 4px;
+  color: var(--color_main);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+}
+.portlet_friends_card-caption-small {
+  display: block;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  max-height: 18px;
+  display: inline-block;
+  margin-bottom: 4px;
+  color: var(--color_main);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+/* portlet-friends.css?file=../ui/components/Card/CardInfo.styl */
+.portlet_friends_card-info {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  color: var(--color_secondary);
+}
+.portlet_friends_card-info.portlet_friends___lighter {
+  color: var(--color_secondary);
+}
+.portlet_friends_card-info.portlet_friends___small {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  display: inline-block;
+}
+
+/* portlet-friends.css?file=../ui/components/Card/CardPhoto.styl */
+.portlet_friends_card-photo {
+  position: relative;
+  flex-shrink: 0;
+}
+.portlet_friends_card-photo.portlet_friends___24 {
+  width: 24px;
+  height: 24px;
+}
+.portlet_friends_card-photo.portlet_friends___32 {
+  width: 32px;
+  height: 32px;
+}
+.portlet_friends_card-photo.portlet_friends___40 {
+  width: 40px;
+}
+.portlet_friends_card-photo.portlet_friends___48 {
+  width: 48px;
+  height: 48px;
+}
+.portlet_friends_card-photo.portlet_friends___60 {
+  width: 60px;
+}
+.portlet_friends_card-photo.portlet_friends___64 {
+  width: 64px;
+}
+.portlet_friends_card-photo.portlet_friends___80 {
+  width: 80px;
+  height: 80px;
+}
+.portlet_friends_card-photo.portlet_friends___84 {
+  width: 84px;
+}
+.portlet_friends_card-photo.portlet_friends___96 {
+  width: 96px;
+  height: 96px;
+}
+.portlet_friends_card-photo.portlet_friends___112 {
+  width: 112px;
+  height: 112px;
+}
+.portlet_friends_card-photo.portlet_friends___120 {
+  width: 120px;
+  height: auto;
+}
+.portlet_friends_card-photo.portlet_friends___128 {
+  width: 128px;
+  height: 128px;
+}
+.portlet_friends_card-photo.portlet_friends___131 {
+  width: 131px;
+  height: 131px;
+}
+.portlet_friends_card-photo.portlet_friends___152 {
+  width: 152px;
+  height: 152px;
+}
+.portlet_friends_card-photo.portlet_friends___160 {
+  width: 160px;
+  height: 160px;
+}
+.portlet_friends_card-photo.portlet_friends___176 {
+  width: 176px;
+  height: 176px;
+}
+.portlet_friends_card-photo.portlet_friends___204 {
+  width: 204px;
+  height: 204px;
+}
+.portlet_friends_card-photo.portlet_friends___208 {
+  width: 208px;
+  height: 208px;
+}
+.portlet_friends_card-photo.portlet_friends___adaptive {
+  width: 100%;
+  height: 100%;
+}
+.portlet_friends_card-photo.portlet_friends___gap-right {
+  margin-right: 16px;
+}
+.portlet_friends_card-photo.portlet_friends___gap-right__small {
+  margin-right: 8px;
+}
+.portlet_friends_card-photo.portlet_friends___gap-right__medium {
+  margin-right: 12px;
+}
+
+/* portlet-friends.css?file=../ui/components/Card/CardRight.styl */
+.portlet_friends_card-right2 {
+  margin-left: 16px;
+}
+
+/* portlet-friends.css?file=../ui/components/Card/CardSection.styl */
+.portlet_friends_card-section {
+  display: flex;
+  flex: 1 1 50%;
+  flex-direction: column;
+  min-width: 0;
+}
+.portlet_friends_card-section.portlet_friends___horizontal {
+  flex-direction: row;
+}
+.portlet_friends_card-section.portlet_friends___content-width {
+  flex: 0 0 0;
+  min-width: auto;
+}
+
+/* portlet-friends.css?file=common/PortletCard/PortletCard.styl */
+.portlet_friends_card3 + .portlet_friends_card3 {
+  margin-top: 16px;
+}
+.portlet_friends_photo {
+  height: 40px;
+  margin-right: 12px;
+}
+.portlet_friends_title {
+  display: flex;
+  margin-bottom: 2px;
+  color: var(--dynamic-text-and-icons-base-primary);
+  font-size: 13px;
+}
+.portlet_friends_title .portlet_friends_title-link {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  display: inline-block;
+}
+.portlet_friends_comment {
+  color: var(--dynamic-text-and-icons-base-secondary);
+  font-size: 13px;
+}
+.portlet_friends_right {
+  align-self: center;
+  margin-left: 12px;
+  color: var(--color_secondary);
+}
+
+/* portlet-friends.css?file=../ui/components/IconLoader/IconLoader.styl */
+.portlet_friends_loader {
+  animation: portlet_friends_spin .5s steps(12) infinite;
+}
+@keyframes portlet_friends_spin {
+  0% {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* portlet-friends.css?file=friends/components/PortletFriends/PortletFriends.styl */
+.portlet_friends_button {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  color: var(--color_secondary);
+  opacity: .5;
+  transition: opacity .3s;
+}
+.portlet_friends_button:focus-visible {
+  outline: var(--focus-outline);
+}
+.portlet_friends_button:hover {
+  opacity: 1;
+}
+.portlet_friends_comment2 {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  display: inline-block;
+}
+.portlet_friends_card {
+  position: relative;
+}
+.portlet_friends_card .portlet_friends_card-right {
+  opacity: 0;
+  transition: opacity .15s;
+}
+.portlet_friends_card:hover .portlet_friends_card-right {
+  opacity: 1;
+}
+.portlet_friends_card-right {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  right: -8px;
+  top: 0;
+  bottom: 0;
+  background: var(--color_surface);
+  box-shadow: -8px -8px 20px 0 var(--color_surface);
+}
+.portlet_friends_icon3 {
+  padding: 8px;
+}
+/*# sourceMappingURL=portlet-friends-latest-EKJVLPJ4.css.map */

@@ -1,0 +1,2 @@
+define(["require","exports"],function(require,exports){"use strict";Object.defineProperty(exports,"__esModule",{value:true});Object.defineProperty(exports,"default",{enumerable:true,get:function(){return memoize}});function memoize(fn){var cache=Object.create(null);return function(arg){return cache[arg]===void 0&&(cache[arg]=fn(arg)),cache[arg]}}});
+//# sourceMappingURL=@emotion_memoize-0.9.0-EAD5Q336-amd.js.map

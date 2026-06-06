@@ -1,0 +1,5 @@
+define(["OK/CurrentUserCfg","OK/GwtConfig"],function(v,L){
+var g = {};"use strict";function k(e,r){if(!(e instanceof r)){throw new TypeError("Cannot call a class as a function")}}function h(e,r){for(var n=0;n<r.length;n++){var a=r[n];a.enumerable=a.enumerable||false;a.configurable=true;if("value"in a)a.writable=true;Object.defineProperty(e,a.key,a)}}function m(e,r,n){if(r)h(e.prototype,r);return e}function c(e,r){return{"url":e[0],"substr":r}}var w=function(){function e(){k(this,e)}m(e,[{key:"parse",value:function r(n){var a=arguments.length>1&&arguments[1]!==void 0?arguments[1]:false;var f=this;return new Promise(function(t){t(f.parseLinks(n,a))})}},{key:"parseLinks",value:function r(n){var a=arguments.length>1&&arguments[1]!==void 0?arguments[1]:false;var f=v.getInstance().getUrlPattern();var t=[];if(n&&n.trim().length!==0){var o=n.split(/\s+/);for(var s=0;s<o.length;s++){var i=o[s];var u=f.exec(i),_=u!=null&&u[0]===i;if(_){if(a){var l=n.charAt(n.length-1);if(l===" "||l==="\n"||l===" "){t.push(c(u,i))}}else{t.push(c(u,i))}}}}return t}}]);return e}();g.LinkDetector=w
+return g;
+});
+//# sourceMappingURL=LinkDetector_lwq0y5ip.js.map

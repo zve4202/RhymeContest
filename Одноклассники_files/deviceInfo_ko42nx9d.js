@@ -1,0 +1,2 @@
+define(["res/js/utils_h7xdxcnk"],function(e){"use strict";var c=new Date().getFullYear();var n="path=/; expires=Tue, 19 Jan ".concat(c+10," 03:14:07 GMT");function o(r,a){try{document.cookie="".concat(r,"=").concat(a,"; ").concat(n)}catch(i){window.console.error(i)}}try{o("_touch",e.isTouchDevice());o("_hover",e.supportsHover());t()}catch(r){window.console.error(r)}function t(){o("_breakpoint",e.breakpointObserver.getCurrentBreakpoint())}e.breakpointObserver.subscribe(t)});
+//# sourceMappingURL=deviceInfo_ko42nx9d.js.map

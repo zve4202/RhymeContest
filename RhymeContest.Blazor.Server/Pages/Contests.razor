@@ -1,0 +1,76 @@
+@page "/contests"
+@using Microsoft.EntityFrameworkCore
+@inject RhymeContest.Module.BusinessObjects.RhymeContestEFCoreDbContext DbContext
+
+<h1>Конкурсы</h1>
+
+<section class="contests-overview">
+    <h2>Текущие конкурсы</h2>
+    @if (CurrentContests == null)
+    {
+        <div>Загрузка...</div>
+    }
+    else if (!CurrentContests.Any())
+    {
+        <div>Текущих конкурсов нет.</div>
+    }
+    else
+    {
+        <div class="contests-grid">
+            @foreach (var c in CurrentContests)
+            {
+                <a class="contest-card" href="/contest">
+                    <div class="contest-card-header">@c.Title</div>
+                    <div class="contest-card-sub">Статус: @c.Status</div>
+                    <div class="contest-card-desc">@c.Description</div>
+                </a>
+            }
+        </div>
+    }
+</section>
+
+<section class="contests-closed">
+    <h2>Завершённые конкурсы</h2>
+    @if (ClosedContests == null)
+    {
+        <div>Загрузка...</div>
+    }
+    else if (!ClosedContests.Any())
+    {
+        <div>Нет закрытых конкурсов.</div>
+    }
+    else
+    {
+        <ul>
+            @foreach (var c in ClosedContests)
+            {
+                <li>@c.Title — @c.Description</li>
+            }
+        </ul>
+    }
+</section>
+
+@code {
+    private List<RhymeContest.Module.BusinessObjects.Contest> CurrentContests;
+    private List<RhymeContest.Module.BusinessObjects.Contest> ClosedContests;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Load contests from DbContext; fallback to empty lists on error
+        try
+        {
+            CurrentContests = await DbContext.Contests
+                .Where(c => c.Status == RhymeContest.Module.BusinessObjects.ContestStatus.Open || c.Status == RhymeContest.Module.BusinessObjects.ContestStatus.VotingOpen)
+                .ToListAsync();
+
+            ClosedContests = await DbContext.Contests
+                .Where(c => c.Status == RhymeContest.Module.BusinessObjects.ContestStatus.Closed || c.Status == RhymeContest.Module.BusinessObjects.ContestStatus.Results)
+                .ToListAsync();
+        }
+        catch
+        {
+            CurrentContests = new List<RhymeContest.Module.BusinessObjects.Contest>();
+            ClosedContests = new List<RhymeContest.Module.BusinessObjects.Contest>();
+        }
+    }
+}

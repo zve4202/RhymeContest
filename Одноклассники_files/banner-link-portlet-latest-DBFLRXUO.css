@@ -1,0 +1,323 @@
+/* banner-link-portlet.css?file=../ui/components/Icon/Icon.styl */
+.banner_link_portlet_icon {
+  display: inline-block;
+}
+.banner_link_portlet_icon > svg {
+  display: block;
+}
+.banner_link_portlet_icon.banner_link_portlet___is-flipped {
+  transform: scaleX(-1);
+}
+.banner_link_portlet_icon.banner_link_portlet___margin-right {
+  margin-right: 4px;
+}
+.banner_link_portlet_icon.banner_link_portlet___margin-left {
+  margin-left: 4px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-8 {
+  width: 8px;
+  height: 8px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-10 {
+  width: 10px;
+  height: 10px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-12 {
+  width: 12px;
+  height: 12px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-16 {
+  width: 16px;
+  height: 16px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-18 {
+  width: 18px;
+  height: 18px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-20 {
+  width: 20px;
+  height: 20px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-24 {
+  width: 24px;
+  height: 24px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-26 {
+  width: 26px;
+  height: 26px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-28 {
+  width: 28px;
+  height: 28px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-32 {
+  width: 32px;
+  height: 32px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-36 {
+  width: 36px;
+  height: 36px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-40 {
+  width: 40px;
+  height: 40px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-44 {
+  width: 44px;
+  height: 44px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-48 {
+  width: 48px;
+  height: 48px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-54 {
+  width: 54px;
+  height: 54px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-56 {
+  width: 56px;
+  height: 56px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-60 {
+  width: 60px;
+  height: 60px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-64 {
+  width: 64px;
+  height: 64px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-80 {
+  width: 80px;
+  height: 80px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-96 {
+  width: 96px;
+  height: 96px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-100 {
+  width: 100px;
+  height: 100px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-120 {
+  width: 120px;
+  height: 120px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-128 {
+  width: 128px;
+  height: 128px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-132 {
+  width: 132px;
+  height: 132px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-144 {
+  width: 144px;
+  height: 144px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-152 {
+  width: 152px;
+  height: 152px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-160 {
+  width: 160px;
+  height: 160px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-176 {
+  width: 176px;
+  height: 176px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-208 {
+  width: 208px;
+  height: 208px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-240 {
+  width: 240px;
+  height: 240px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-288 {
+  width: 288px;
+  height: 288px;
+}
+.banner_link_portlet_icon.banner_link_portlet___size-full {
+  width: 100%;
+  height: 100%;
+}
+.svg-fill {
+  fill: currentColor;
+}
+.svg-stroke {
+  stroke: currentColor;
+}
+
+/* banner-link-portlet.css?file=../ui/components/Button/ButtonClean.styl */
+.banner_link_portlet_button-clean {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+}
+.banner_link_portlet_button-clean:focus-visible {
+  outline: var(--focus-outline);
+}
+
+/* banner-link-portlet.css?file=../ui/components/DropDownMenu/DropDownMenu.styl */
+.banner_link_portlet_wrapper {
+  position: relative;
+}
+.banner_link_portlet_wrapper .banner_link_portlet_menu.banner_link_portlet___full-width {
+  right: auto;
+  box-sizing: border-box;
+  min-width: auto;
+  transform: none;
+}
+.banner_link_portlet_wrapper .banner_link_portlet_menu.banner_link_portlet___left {
+  left: 0;
+}
+.banner_link_portlet_wrapper .banner_link_portlet_menu.banner_link_portlet___right {
+  right: 0;
+}
+.banner_link_portlet_wrapper .banner_link_portlet_menu.banner_link_portlet___center {
+  left: 50%;
+  transform: translate(-50%);
+}
+.banner_link_portlet_wrapper .banner_link_portlet_menu.banner_link_portlet___side-top {
+  top: auto;
+  bottom: 100%;
+  margin-bottom: 4px;
+}
+.banner_link_portlet_wrapper .banner_link_portlet_menu.banner_link_portlet___hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* banner-link-portlet.css?file=banner-link/components/AdvertBadge/AdvertBadge.styl */
+.banner_link_portlet_advert-wrapper {
+  position: relative;
+  z-index: 1;
+}
+.banner_link_portlet_advert-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0 12px;
+  font-size: 11px;
+  color: var(--color_secondary);
+  cursor: pointer;
+  opacity: .5;
+}
+.banner_link_portlet_advert-badge:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+.banner_link_portlet_menu2 {
+  font-size: var(--fs-s);
+  line-height: 16px;
+  width: 240px;
+  position: absolute;
+  top: 100%;
+  columns: 1;
+  padding: 8px;
+  border-radius: 16px;
+  box-shadow: var(--box-shadow_sc-menu-redesign2023);
+  border: var(--delimiter_global);
+  background-color: var(--color_surface);
+  cursor: auto;
+  z-index: 3200;
+  margin-top: 4px;
+}
+.banner_link_portlet_menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: 36px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: var(--color_main);
+  font-size: var(--fs-n);
+  cursor: pointer;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  align-items: flex-start;
+  gap: 8px;
+  height: auto;
+  white-space: normal;
+  color: var(--color_secondary);
+  text-align: initial;
+}
+.banner_link_portlet_menu-item:hover {
+  background-color: var(--color_main-008);
+}
+.banner_link_portlet_menu-item:hover {
+  text-decoration: none;
+  background-color: var(--color_main-004);
+}
+.banner_link_portlet_icon2 {
+  flex-shrink: 0;
+}
+
+/* banner-link-portlet.css?file=banner-link/components/BannerLink/BannerLinkPortlet.styl */
+.banner_link_portlet_banner-link-portlet {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+.banner_link_portlet_banner-link-portlet:hover .banner_link_portlet_arrow {
+  color: var(--color_main);
+}
+.banner_link_portlet_navigation-link {
+  position: absolute;
+  inset: 0;
+}
+.banner_link_portlet_icon-container {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  border-radius: 16px;
+}
+.banner_link_portlet_icon3 {
+  width: 48px;
+  height: 48px;
+}
+.banner_link_portlet_text-container {
+  position: relative;
+}
+.banner_link_portlet_text {
+  font-size: var(--fs-n);
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  margin: 0 12px;
+  color: var(--color_main);
+  display: block;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 19px;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  max-height: 57px;
+}
+.banner_link_portlet_arrow {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: var(--color_secondary);
+}
+/*# sourceMappingURL=banner-link-portlet-latest-DBFLRXUO.css.map */

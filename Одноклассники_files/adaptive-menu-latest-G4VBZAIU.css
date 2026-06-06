@@ -1,0 +1,374 @@
+/* adaptive-menu.css?file=../ui/components/Icon/Icon.styl */
+.adaptive_menu_icon {
+  display: inline-block;
+}
+.adaptive_menu_icon > svg {
+  display: block;
+}
+.adaptive_menu_icon.adaptive_menu___is-flipped {
+  transform: scaleX(-1);
+}
+.adaptive_menu_icon.adaptive_menu___margin-right {
+  margin-right: 4px;
+}
+.adaptive_menu_icon.adaptive_menu___margin-left {
+  margin-left: 4px;
+}
+.adaptive_menu_icon.adaptive_menu___size-8 {
+  width: 8px;
+  height: 8px;
+}
+.adaptive_menu_icon.adaptive_menu___size-10 {
+  width: 10px;
+  height: 10px;
+}
+.adaptive_menu_icon.adaptive_menu___size-12 {
+  width: 12px;
+  height: 12px;
+}
+.adaptive_menu_icon.adaptive_menu___size-16 {
+  width: 16px;
+  height: 16px;
+}
+.adaptive_menu_icon.adaptive_menu___size-18 {
+  width: 18px;
+  height: 18px;
+}
+.adaptive_menu_icon.adaptive_menu___size-20 {
+  width: 20px;
+  height: 20px;
+}
+.adaptive_menu_icon.adaptive_menu___size-24 {
+  width: 24px;
+  height: 24px;
+}
+.adaptive_menu_icon.adaptive_menu___size-26 {
+  width: 26px;
+  height: 26px;
+}
+.adaptive_menu_icon.adaptive_menu___size-28 {
+  width: 28px;
+  height: 28px;
+}
+.adaptive_menu_icon.adaptive_menu___size-32 {
+  width: 32px;
+  height: 32px;
+}
+.adaptive_menu_icon.adaptive_menu___size-36 {
+  width: 36px;
+  height: 36px;
+}
+.adaptive_menu_icon.adaptive_menu___size-40 {
+  width: 40px;
+  height: 40px;
+}
+.adaptive_menu_icon.adaptive_menu___size-44 {
+  width: 44px;
+  height: 44px;
+}
+.adaptive_menu_icon.adaptive_menu___size-48 {
+  width: 48px;
+  height: 48px;
+}
+.adaptive_menu_icon.adaptive_menu___size-54 {
+  width: 54px;
+  height: 54px;
+}
+.adaptive_menu_icon.adaptive_menu___size-56 {
+  width: 56px;
+  height: 56px;
+}
+.adaptive_menu_icon.adaptive_menu___size-60 {
+  width: 60px;
+  height: 60px;
+}
+.adaptive_menu_icon.adaptive_menu___size-64 {
+  width: 64px;
+  height: 64px;
+}
+.adaptive_menu_icon.adaptive_menu___size-80 {
+  width: 80px;
+  height: 80px;
+}
+.adaptive_menu_icon.adaptive_menu___size-96 {
+  width: 96px;
+  height: 96px;
+}
+.adaptive_menu_icon.adaptive_menu___size-100 {
+  width: 100px;
+  height: 100px;
+}
+.adaptive_menu_icon.adaptive_menu___size-120 {
+  width: 120px;
+  height: 120px;
+}
+.adaptive_menu_icon.adaptive_menu___size-128 {
+  width: 128px;
+  height: 128px;
+}
+.adaptive_menu_icon.adaptive_menu___size-132 {
+  width: 132px;
+  height: 132px;
+}
+.adaptive_menu_icon.adaptive_menu___size-144 {
+  width: 144px;
+  height: 144px;
+}
+.adaptive_menu_icon.adaptive_menu___size-152 {
+  width: 152px;
+  height: 152px;
+}
+.adaptive_menu_icon.adaptive_menu___size-160 {
+  width: 160px;
+  height: 160px;
+}
+.adaptive_menu_icon.adaptive_menu___size-176 {
+  width: 176px;
+  height: 176px;
+}
+.adaptive_menu_icon.adaptive_menu___size-208 {
+  width: 208px;
+  height: 208px;
+}
+.adaptive_menu_icon.adaptive_menu___size-240 {
+  width: 240px;
+  height: 240px;
+}
+.adaptive_menu_icon.adaptive_menu___size-288 {
+  width: 288px;
+  height: 288px;
+}
+.adaptive_menu_icon.adaptive_menu___size-full {
+  width: 100%;
+  height: 100%;
+}
+.svg-fill {
+  fill: currentColor;
+}
+.svg-stroke {
+  stroke: currentColor;
+}
+
+/* adaptive-menu.css?file=components/MenuItem/MenuBoxItem/MenuBoxItem.styl */
+.adaptive_menu_container {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  height: 88px;
+  border-radius: 16px;
+  font-family:
+    Onest,
+    Arial,
+    Helvetica Neue,
+    Helvetica,
+    sans-serif;
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: inherit;
+  text-align: center;
+  word-break: break-word;
+  background-color: var(--dynamic-surface-contrast-low);
+  transition: background-color .15s;
+}
+.adaptive_menu_container:focus-visible {
+  outline: var(--focus-outline);
+}
+.adaptive_menu_container:hover {
+  background-color: var(--dynamic-surface-contrast-mid);
+}
+.adaptive_menu_counter {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+}
+
+/* adaptive-menu.css?file=components/MenuItem/MenuColumnItem/MenuColumnItem.styl */
+.adaptive_menu_item {
+  --button-cell-padding-top: 0px;
+  --button-cell-padding-right: 0px;
+  --button-cell-padding-bottom: 0px;
+  --button-cell-padding-left: 0px;
+}
+
+/* adaptive-menu.css?file=components/MenuItem/MenuItem.styl */
+.adaptive_menu_switch {
+  width: 38px;
+  height: 24px;
+}
+.adaptive_menu_switch .knob__LtsLg,
+.adaptive_menu_switch .Switch_knob {
+  width: 20px;
+  height: 20px;
+}
+.adaptive_menu_switch.__checked__s5yB0 .rail__sIy72,
+.adaptive_menu_switch.Switch___checked .Switch_rail {
+  transform: translate(calc(100% - 20px));
+}
+
+/* adaptive-menu.css?file=../ui/components/Link/Link.styl */
+.adaptive_menu_link {
+  text-decoration: none;
+}
+.adaptive_menu_link:hover {
+  text-decoration: underline;
+}
+.adaptive_menu_link.adaptive_menu___primary {
+  color: var(--color_main);
+}
+.adaptive_menu_link.adaptive_menu___secondary {
+  color: var(--color_secondary);
+}
+.adaptive_menu_link.adaptive_menu___active {
+  color: var(--color_orange);
+}
+.adaptive_menu_link.adaptive_menu___black {
+  color: var(--color_main);
+}
+.adaptive_menu_link.adaptive_menu___white {
+  color: var(--color_white);
+}
+.adaptive_menu_link.adaptive_menu___orange {
+  color: var(--color_orange);
+  text-decoration: none;
+}
+.adaptive_menu_link.adaptive_menu___orange:hover {
+  color: var(--color_action_active_new);
+}
+.adaptive_menu_link.adaptive_menu___none {
+  text-decoration: none;
+  cursor: auto;
+}
+.adaptive_menu_link.adaptive_menu___none:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.adaptive_menu_link.adaptive_menu___no-text-decor,
+.adaptive_menu_link.adaptive_menu___no-text-decor:hover {
+  text-decoration: none;
+}
+
+/* adaptive-menu.css?file=components/GameBubbles/GameBubbles.styl */
+.adaptive_menu_games-bubbles {
+  position: absolute;
+  display: flex;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+}
+.adaptive_menu_bubble {
+  margin-left: 4px;
+}
+
+/* adaptive-menu.css?file=components/MenuItem/MenuLinkItem/MenuLinkItem.styl */
+.adaptive_menu_link2 {
+  margin: 0;
+  border: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+  width: 100%;
+  color: var(--color_main);
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  padding: 7px 6px;
+}
+.adaptive_menu_link2:focus-visible {
+  outline: var(--focus-outline);
+}
+.adaptive_menu_link2[data-active=true],
+.adaptive_menu_link2:hover {
+  text-decoration: none;
+  background-color: var(--dynamic-surface-contrast-low);
+}
+.adaptive_menu_link2:hover .adaptive_menu_icon2 {
+  transform: scale(1.1);
+}
+.adaptive_menu_link2[data-active=true] .adaptive_menu_icon2 {
+  color: var(--color_orange);
+}
+.adaptive_menu_content {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.adaptive_menu_switch2 {
+  margin-left: auto;
+}
+.adaptive_menu_icon2 {
+  flex-shrink: 0;
+  color: var(--color_secondary);
+  margin-right: 12px;
+  transition: transform .15s;
+}
+
+/* adaptive-menu.css?file=components/MenuLinkList/MenuLinkList.styl */
+.adaptive_menu_list {
+  display: flex;
+  flex-direction: column;
+}
+.adaptive_menu_list.adaptive_menu___new {
+  margin: -12px -0px;
+}
+.adaptive_menu_list.adaptive_menu___new > * {
+  margin: 12px 0;
+}
+.adaptive_menu_list.adaptive_menu___new.adaptive_menu___bottom {
+  padding-top: 4px;
+}
+.adaptive_menu_list.adaptive_menu___bottom {
+  margin-top: 16px;
+  border-top: 1px solid var(--dynamic-stroke-contrast-mid);
+  padding-top: 16px;
+}
+.adaptive_menu_item2 {
+  position: relative;
+}
+.adaptive_menu_grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+/* adaptive-menu.css?file=components/AdaptiveMenu/AdaptiveMenu.styl */
+.adaptive_menu_menu {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  max-width: 200px;
+  width: 100%;
+}
+@media (max-width: 1023px) {
+  :root.__is-layout-v6 #adaptive-nav-switcher:checked ~ * .adaptive_menu_menu {
+    gap: 12px;
+    max-width: 100%;
+  }
+}
+/*# sourceMappingURL=adaptive-menu-latest-G4VBZAIU.css.map */

@@ -1,0 +1,230 @@
+/* forum-portlet.css?file=../ui/components/Link/Link.styl */
+.forum_portlet_link {
+  text-decoration: none;
+}
+.forum_portlet_link:hover {
+  text-decoration: underline;
+}
+.forum_portlet_link.forum_portlet___primary {
+  color: var(--color_main);
+}
+.forum_portlet_link.forum_portlet___secondary {
+  color: var(--color_secondary);
+}
+.forum_portlet_link.forum_portlet___active {
+  color: var(--color_orange);
+}
+.forum_portlet_link.forum_portlet___black {
+  color: var(--color_main);
+}
+.forum_portlet_link.forum_portlet___white {
+  color: var(--color_white);
+}
+.forum_portlet_link.forum_portlet___orange {
+  color: var(--color_orange);
+  text-decoration: none;
+}
+.forum_portlet_link.forum_portlet___orange:hover {
+  color: var(--color_action_active_new);
+}
+.forum_portlet_link.forum_portlet___none {
+  text-decoration: none;
+  cursor: auto;
+}
+.forum_portlet_link.forum_portlet___none:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.forum_portlet_link.forum_portlet___no-text-decor,
+.forum_portlet_link.forum_portlet___no-text-decor:hover {
+  text-decoration: none;
+}
+
+/* forum-portlet.css?file=forum-portlet/components/ui/ForumQAList/ForumQAItem/ForumQAItem.styl */
+.forum_portlet_wrapper {
+  position: relative;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+.forum_portlet_item {
+  --uni-cell-padding-top: 8px;
+  --uni-cell-padding-right: 0px;
+  --uni-cell-padding-bottom: 8px;
+  --uni-cell-padding-left: 0px;
+  --uni-cell-gap-right-slot: 84px;
+}
+.forum_portlet_link2 {
+  width: 100%;
+}
+.forum_portlet_question {
+  align-items: center;
+  min-height: 36px;
+}
+.forum_portlet_comment-link {
+  z-index: 2;
+  position: absolute;
+}
+.forum_portlet_expert-text {
+  font-family:
+    Onest,
+    Arial,
+    Helvetica Neue,
+    Helvetica,
+    sans-serif;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 20px;
+}
+.forum_portlet_expert-icon {
+  color: var(--dynamic-text-and-icons-base-secondary);
+}
+.forum_portlet_expert-tag {
+  --tag-custom-color: var(--forum-answer-text-color, #fff);
+  --tag-custom-background-color: var(--forum-answer-background-color, #f70);
+}
+
+/* forum-portlet.css?file=forum-portlet/components/ui/ForumQAList/ForumQAList.styl */
+.forum_portlet_header {
+  --header-padding-top: 0px;
+  --header-padding-right: 0px;
+  --header-padding-bottom: 0px;
+  --header-padding-left: 0px;
+}
+
+/* forum-portlet.css?file=forum-portlet/components/ui/CardWithQA/CardWithQA.styl */
+.forum_portlet_card-with-qa {
+  --default-light-gradient:
+    linear-gradient(
+      180deg,
+      rgba(240,237,235,0) 0%,
+      rgba(240,237,235,.64) 37.4%,
+      #f0edeb 100%);
+  --default-dark-gradient:
+    linear-gradient(
+      180deg,
+      rgba(71,71,79,0) 0%,
+      rgba(71,71,79,.64) 37.4%,
+      #47474f 100%);
+  display: flex;
+  min-height: 184px;
+  max-height: 220px;
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: var(--dynamic-surface-base-tertiary);
+  background-image: var(--card-with-qa-light-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+@media (prefers-color-scheme: dark) {
+  :root.__ui-theme_enabled:not(.__ui-theme_light) .forum_portlet_card-with-qa {
+    background-image: var(--card-with-qa-dark-image);
+  }
+}
+:root.__ui-theme_enabled.__ui-theme_dark .forum_portlet_card-with-qa,
+:root.ds-colors.dark-theme .forum_portlet_card-with-qa {
+  background-image: var(--card-with-qa-dark-image);
+}
+.forum_portlet_card-with-qa:hover {
+  text-decoration: none;
+}
+.forum_portlet_card-with-qa_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 36px;
+  background: var(--card-with-qa-light-bg, --default-light-gradient);
+  padding: 64px 16px 16px;
+}
+.forum_portlet_title {
+  margin-bottom: 4px;
+  --content-custom-text-color: #fff;
+}
+.forum_portlet_sub-title-icon {
+  height:;
+  color: #ffffffa3;
+}
+.forum_portlet_sub-title {
+  --content-custom-text-color: rgba(255,255,255,.64);
+}
+.forum_portlet___view-COMPACT {
+  min-height: auto;
+  height: 128px;
+  background-size: 186px 186px;
+  background-position: bottom -78px right -28px;
+  background-color: var(--card-with-qa-light-bg);
+}
+@media (prefers-color-scheme: dark) {
+  :root.__ui-theme_enabled:not(.__ui-theme_light) .forum_portlet___view-COMPACT {
+    background-color: var(--card-with-qa-dark-bg);
+  }
+}
+:root.__ui-theme_enabled.__ui-theme_dark .forum_portlet___view-COMPACT,
+:root.ds-colors.dark-theme .forum_portlet___view-COMPACT {
+  background-color: var(--card-with-qa-dark-bg);
+}
+.forum_portlet___view-COMPACT .forum_portlet_card-with-qa_content {
+  height: 100%;
+  margin-top: 0;
+  padding-top: 16px;
+  padding-right: 160px;
+  justify-content: space-between;
+  background: none;
+}
+.forum_portlet___view-PLACEHOLDER .forum_portlet_card-with-qa_content {
+  background: var(--card-with-qa-light-bg, --default-light-gradient);
+}
+@media (prefers-color-scheme: dark) {
+  :root.__ui-theme_enabled:not(.__ui-theme_light) .forum_portlet___view-PLACEHOLDER .forum_portlet_card-with-qa_content {
+    background: var(--card-with-qa-dark-bg, --default-dark-gradient);
+  }
+}
+:root.__ui-theme_enabled.__ui-theme_dark .forum_portlet___view-PLACEHOLDER .forum_portlet_card-with-qa_content,
+:root.ds-colors.dark-theme .forum_portlet___view-PLACEHOLDER .forum_portlet_card-with-qa_content {
+  background: var(--card-with-qa-dark-bg, --default-dark-gradient);
+}
+.forum_portlet___view-COMPACT .forum_portlet_title,
+.forum_portlet___view-PLACEHOLDER .forum_portlet_title {
+  --content-custom-text-color: var(--dynamic-text-and-icons-base-primary);
+}
+.forum_portlet___view-COMPACT .forum_portlet_sub-title-icon,
+.forum_portlet___view-PLACEHOLDER .forum_portlet_sub-title-icon {
+  color: var(--dynamic-text-and-icons-base-secondary);
+}
+.forum_portlet___view-COMPACT .forum_portlet_sub-title,
+.forum_portlet___view-PLACEHOLDER .forum_portlet_sub-title {
+  --content-custom-text-color: var(--dynamic-text-and-icons-base-secondary);
+}
+
+/* forum-portlet.css?file=forum-portlet/components/ForumPortlet/ForumPortlet.styl */
+.forum_portlet_forum-portlet {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 16px;
+}
+.forum_portlet_title2 {
+  padding-right: 28px;
+  font-family:
+    Onest,
+    Arial,
+    Helvetica Neue,
+    Helvetica,
+    sans-serif;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.forum_portlet_unicell-custom-vars {
+  --uni-cell-padding-left: 0px;
+  --uni-cell-padding-right: 0px;
+  --uni-cell-padding-top: 0px;
+  --uni-cell-padding-bottom: 0px;
+}
+/*# sourceMappingURL=forum-portlet-latest-2C42VMWI.css.map */

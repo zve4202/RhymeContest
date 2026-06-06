@@ -1,0 +1,5 @@
+define(["jquery"],function(u){
+var d = {};"use strict";function l(a){return a&&a.__esModule?a:{default:a}}var e=l(u);e.default.event.special.textchange={setup:function a(t,n){e.default(this).data("lastValue",this.contentEditable==="true"?e.default(this).html():e.default(this).val());e.default(this).bind("keyup.textchange",e.default.event.special.textchange.handler);e.default(this).bind("cut.textchange paste.textchange input.textchange",e.default.event.special.textchange.delayedHandler)},teardown:function a(t){e.default(this).unbind(".textchange").removeData("lastValue")},handler:function a(t){e.default.event.special.textchange.triggerIfChanged(e.default(this))},delayedHandler:function a(t){var n=e.default(this);setTimeout(function(){e.default.event.special.textchange.triggerIfChanged(n)},25)},triggerIfChanged:function a(t){var n=t[0].contentEditable==="true"?t.html():t.val();if(n!==t.data("lastValue")){t.trigger("textchange",[t.data("lastValue")]);t.data("lastValue",n)}}};var i=e.default.event.special.textchange;d.default=i;Object.defineProperty(d,"__esModule",{value:true})
+return d;
+});
+//# sourceMappingURL=textchange_g79b2m90.js.map

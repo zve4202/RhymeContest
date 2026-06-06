@@ -1,0 +1,5 @@
+define(["OK/cookie","OK/logger"],function(i,l){
+var f = {};"use strict";function p(e){if(e&&e.__esModule)return e;var n=Object.create(null);if(e){Object.keys(e).forEach(function(t){if(t!=="default"){var r=Object.getOwnPropertyDescriptor(e,t);Object.defineProperty(n,t,r.get?r:{enumerable:true,get:function(){return e[t]}})}})}n.default=e;return n}var o=p(l);var d=4e3;var u="abw";var c="abp-wl";function a(e){return new Promise(function(n,t){var r=document.createElement("script");r.src="https://limg.imgsmail.ru/informers/abp/px.js?ch="+e;r.onload=function(){n();o.success(c,"ch-".concat(e,".load"))};r.onerror=function(){t();o.success(c,"ch-".concat(e,".error"))};document.head.appendChild(r)})}window["abp"]=window["abp"]||false;var s=new Promise(function(e,n){setTimeout(n,d);var t=false;a(1).catch(function(r){t=true;throw r}).then(function(){return a(2)}).then(n,function(){if(t||!window["abp"]){n()}else{e()}})});s.then(function(){i.setCookie(u,"1",30,"/");o.success(c,"yes")},function(){i.clearCookie(u,"/");o.success(c,"no")});function m(){return s}f.detect=m
+return f;
+});
+//# sourceMappingURL=wld_dk1dp0dn.js.map

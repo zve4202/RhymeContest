@@ -1,0 +1,4 @@
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\изображения\Логотип.svg
+wwwroot\изображения\SplashScreen.svg

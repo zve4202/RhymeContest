@@ -1,0 +1,52 @@
+/* ui-navigation-user-block.css?file=components/Link/Link.styl */
+.ui_navigation_user_block_link {
+  text-decoration: none;
+}
+.ui_navigation_user_block_link:hover {
+  text-decoration: underline;
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___primary {
+  color: var(--color_main);
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___secondary {
+  color: var(--color_secondary);
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___active {
+  color: var(--color_orange);
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___black {
+  color: var(--color_main);
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___white {
+  color: var(--color_white);
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___orange {
+  color: var(--color_orange);
+  text-decoration: none;
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___orange:hover {
+  color: var(--color_action_active_new);
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___none {
+  text-decoration: none;
+  cursor: auto;
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___none:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.ui_navigation_user_block_link.ui_navigation_user_block___no-text-decor,
+.ui_navigation_user_block_link.ui_navigation_user_block___no-text-decor:hover {
+  text-decoration: none;
+}
+
+/* ui-navigation-user-block.css?file=projects/navigation-user-block/components/NavigationUserBlock/NavigationUserBlock.styl */
+.ui_navigation_user_block_navigation-user-block {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ui_navigation_user_block_avatar {
+  flex-shrink: 0;
+}
+/*# sourceMappingURL=ui-navigation-user-block-latest-WV5YIAF4.css.map */

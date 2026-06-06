@@ -1,0 +1,1161 @@
+/* fixed-promo-banner.css?file=../ui/components/DropDownMenu/DropDownMenu.styl */
+.fixed_promo_banner_wrapper {
+  position: relative;
+}
+.fixed_promo_banner_wrapper .fixed_promo_banner_menu.fixed_promo_banner___full-width {
+  right: auto;
+  box-sizing: border-box;
+  min-width: auto;
+  transform: none;
+}
+.fixed_promo_banner_wrapper .fixed_promo_banner_menu.fixed_promo_banner___left {
+  left: 0;
+}
+.fixed_promo_banner_wrapper .fixed_promo_banner_menu.fixed_promo_banner___right {
+  right: 0;
+}
+.fixed_promo_banner_wrapper .fixed_promo_banner_menu.fixed_promo_banner___center {
+  left: 50%;
+  transform: translate(-50%);
+}
+.fixed_promo_banner_wrapper .fixed_promo_banner_menu.fixed_promo_banner___side-top {
+  top: auto;
+  bottom: 100%;
+  margin-bottom: 4px;
+}
+.fixed_promo_banner_wrapper .fixed_promo_banner_menu.fixed_promo_banner___hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Icon/Icon.styl */
+.fixed_promo_banner_icon {
+  display: inline-block;
+}
+.fixed_promo_banner_icon > svg {
+  display: block;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___is-flipped {
+  transform: scaleX(-1);
+}
+.fixed_promo_banner_icon.fixed_promo_banner___margin-right {
+  margin-right: 4px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___margin-left {
+  margin-left: 4px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-8 {
+  width: 8px;
+  height: 8px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-10 {
+  width: 10px;
+  height: 10px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-12 {
+  width: 12px;
+  height: 12px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-16 {
+  width: 16px;
+  height: 16px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-18 {
+  width: 18px;
+  height: 18px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-20 {
+  width: 20px;
+  height: 20px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-24 {
+  width: 24px;
+  height: 24px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-26 {
+  width: 26px;
+  height: 26px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-28 {
+  width: 28px;
+  height: 28px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-32 {
+  width: 32px;
+  height: 32px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-36 {
+  width: 36px;
+  height: 36px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-40 {
+  width: 40px;
+  height: 40px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-44 {
+  width: 44px;
+  height: 44px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-482 {
+  width: 48px;
+  height: 48px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-54 {
+  width: 54px;
+  height: 54px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-56 {
+  width: 56px;
+  height: 56px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-60 {
+  width: 60px;
+  height: 60px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-64 {
+  width: 64px;
+  height: 64px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-80 {
+  width: 80px;
+  height: 80px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-96 {
+  width: 96px;
+  height: 96px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-100 {
+  width: 100px;
+  height: 100px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-120 {
+  width: 120px;
+  height: 120px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-128 {
+  width: 128px;
+  height: 128px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-132 {
+  width: 132px;
+  height: 132px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-144 {
+  width: 144px;
+  height: 144px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-152 {
+  width: 152px;
+  height: 152px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-160 {
+  width: 160px;
+  height: 160px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-176 {
+  width: 176px;
+  height: 176px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-208 {
+  width: 208px;
+  height: 208px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-240 {
+  width: 240px;
+  height: 240px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-288 {
+  width: 288px;
+  height: 288px;
+}
+.fixed_promo_banner_icon.fixed_promo_banner___size-full {
+  width: 100%;
+  height: 100%;
+}
+.svg-fill {
+  fill: currentColor;
+}
+.svg-stroke {
+  stroke: currentColor;
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Button/ButtonClean.styl */
+.fixed_promo_banner_button-clean {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+}
+.fixed_promo_banner_button-clean:focus-visible {
+  outline: var(--focus-outline);
+}
+
+/* fixed-promo-banner.css?file=components/AdInfo/AdInfo.styl */
+.fixed_promo_banner_info-dropdown-menu {
+  width: 222px;
+  position: absolute;
+  top: 100%;
+  columns: 1;
+  padding: 8px;
+  border-radius: 16px;
+  box-shadow: var(--box-shadow_sc-menu-redesign2023);
+  border: var(--delimiter_global);
+  background-color: var(--color_surface);
+  cursor: auto;
+  top: calc(100% + 6px);
+}
+.fixed_promo_banner_info-dropdown-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: 36px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: var(--color_main);
+  font-size: var(--fs-n);
+  cursor: pointer;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  text-decoration: none;
+}
+.fixed_promo_banner_info-dropdown-menu-item:hover {
+  background-color: var(--color_main-008);
+}
+.fixed_promo_banner_info-dropdown-menu-item.fixed_promo_banner___with-desc {
+  align-items: self-start;
+  height: auto;
+}
+.fixed_promo_banner_info-dropdown-menu-item-desc-container {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.fixed_promo_banner_info-dropdown-menu-item-desc-tip {
+  font-family:
+    Onest,
+    Arial,
+    Helvetica Neue,
+    Helvetica,
+    sans-serif;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  margin-top: 4px;
+  color: var(--color_secondary);
+}
+.fixed_promo_banner_info-dropdown-button {
+  margin: 0;
+  border: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  font-family:
+    Onest,
+    Arial,
+    Helvetica Neue,
+    Helvetica,
+    sans-serif;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--color_white);
+  background-color: var(--color_black-032);
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  padding: 2px 4px 2px 8px;
+}
+.fixed_promo_banner_info-dropdown-button:focus-visible {
+  outline: var(--focus-outline);
+}
+.fixed_promo_banner_info-dropdown-button-icon {
+  margin-left: 2px;
+}
+.fixed_promo_banner_info-label {
+  font-family:
+    Onest,
+    Arial,
+    Helvetica Neue,
+    Helvetica,
+    sans-serif;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--color_white);
+  background-color: var(--color_black-032);
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Heading/Heading.styl */
+.fixed_promo_banner_heading__h1,
+.fixed_promo_banner_heading__h2,
+.fixed_promo_banner_heading__h3 {
+  margin: 0;
+  padding: 16px;
+  border-radius: 4px 4px 0 0;
+  color: var(--color_main);
+  font-weight: 600;
+  word-wrap: break-word;
+}
+.fixed_promo_banner_heading__h1.fixed_promo_banner___no-padding,
+.fixed_promo_banner_heading__h2.fixed_promo_banner___no-padding,
+.fixed_promo_banner_heading__h3.fixed_promo_banner___no-padding {
+  padding: 16px 0;
+}
+.fixed_promo_banner_heading__h1 {
+  font-size: 21px;
+  line-height: 1;
+}
+.fixed_promo_banner_heading__h2 {
+  font-size: 16px;
+  line-height: 1.3;
+}
+.fixed_promo_banner_heading__h3 {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Loader/FetchingHorizontalLoader/FetchingHorizontalLoader.styl */
+.fixed_promo_banner_loader {
+  position: relative;
+  display: inline-block;
+  width: 34px;
+  height: 8px;
+  padding: 0;
+  text-align: center;
+}
+.fixed_promo_banner_loader:before,
+.fixed_promo_banner_loader:after {
+  position: absolute;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color_main);
+  transform: scale(.75);
+  opacity: .5;
+  content: "";
+}
+.fixed_promo_banner_loader.fixed_promo_banner___light2:before,
+.fixed_promo_banner_loader.fixed_promo_banner___light2:after {
+  background: var(--color_white);
+}
+.fixed_promo_banner_loader.fixed_promo_banner___small {
+  width: 16px;
+  height: 4px;
+}
+.fixed_promo_banner_loader.fixed_promo_banner___small:before,
+.fixed_promo_banner_loader.fixed_promo_banner___small:after {
+  width: 4px;
+  height: 4px;
+  background: var(--color_secondary);
+}
+.fixed_promo_banner_loader.fixed_promo_banner___small:before {
+  margin: -4px 0 0 -10px;
+}
+.fixed_promo_banner_loader.fixed_promo_banner___small:after {
+  margin: -4px -6px 0 0;
+}
+.fixed_promo_banner_loader:before {
+  left: 50%;
+  margin: -4px 0 0 -15px;
+  animation: fixed_promo_banner_show .9s 0s infinite linear;
+}
+.fixed_promo_banner_loader:after {
+  right: 50%;
+  margin: -4px -15px 0 0;
+  animation: fixed_promo_banner_show .9s .3s infinite linear;
+}
+.fixed_promo_banner_loader .fixed_promo_banner_item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: var(--color_main);
+  transform: scale(.75);
+  opacity: .5;
+  animation: fixed_promo_banner_show .9s .15s infinite linear;
+}
+.fixed_promo_banner_loader .fixed_promo_banner_item.fixed_promo_banner___small {
+  width: 4px;
+  height: 4px;
+  background: var(--color_secondary);
+}
+.fixed_promo_banner_loader .fixed_promo_banner_item.fixed_promo_banner___light2 {
+  background: var(--color_white);
+}
+@keyframes fixed_promo_banner_show {
+  0% {
+    transform: scale(.75);
+    opacity: .5;
+  }
+  25% {
+    transform: scale(.75);
+    opacity: .5;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(.75);
+    opacity: .5;
+  }
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Spin/Spin.styl */
+.fixed_promo_banner_spin {
+  display: inline-block;
+}
+.fixed_promo_banner_spin.fixed_promo_banner___center2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.fixed_promo_banner_spin.fixed_promo_banner___absolute {
+  position: absolute;
+}
+.fixed_promo_banner_spin.fixed_promo_banner___fixed {
+  position: fixed;
+}
+.fixed_promo_banner_spin.fixed_promo_banner___absolute,
+.fixed_promo_banner_spin.fixed_promo_banner___fixed {
+  display: block;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.fixed_promo_banner_spin-container.fixed_promo_banner___with-label {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+}
+.fixed_promo_banner_spin-icon-wrapper {
+  line-height: 0;
+}
+.fixed_promo_banner_spin-icon-wrapper.fixed_promo_banner___default {
+  width: 32px;
+  height: 32px;
+}
+.fixed_promo_banner_spin-icon-wrapper.fixed_promo_banner___small2 {
+  width: 16px;
+  height: 16px;
+}
+.fixed_promo_banner_spin-label {
+  margin-top: 16px;
+  font-size: var(--fs-l);
+  line-height: 21px;
+  color: var(--color_secondary);
+}
+.fixed_promo_banner_spin-icon svg {
+  animation: fixed_promo_banner_rotate 3.5s linear infinite;
+}
+.fixed_promo_banner_spin-icon svg circle {
+  stroke: var(--color_orange);
+  animation: fixed_promo_banner_arcs 3.9s cubic-bezier(.82, .1, .48, 1) infinite;
+}
+@media (prefers-color-scheme: dark) {
+  :root.__ui-theme_enabled:not(.__ui-theme_light) .fixed_promo_banner_spin-icon svg circle {
+    stroke: var(--color_white);
+  }
+}
+:root.__ui-theme_enabled.__ui-theme_dark .fixed_promo_banner_spin-icon svg circle,
+:root.ds-colors.dark-theme .fixed_promo_banner_spin-icon svg circle {
+  stroke: var(--color_white);
+}
+@keyframes fixed_promo_banner_rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes fixed_promo_banner_arcs {
+  0% {
+    stroke-dashoffset: 87.9646;
+  }
+  12.5% {
+    stroke-dashoffset: 65.97345;
+  }
+  25% {
+    stroke-dashoffset: 43.9823;
+  }
+  37.5% {
+    stroke-dashoffset: 21.99115;
+  }
+  50% {
+    stroke-dashoffset: 0;
+  }
+  62.5% {
+    stroke-dashoffset: -21.99115;
+  }
+  75% {
+    stroke-dashoffset: -43.9823;
+  }
+  87.5% {
+    stroke-dashoffset: -65.97345;
+  }
+  to {
+    stroke-dashoffset: -87.9646;
+  }
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Spinner/Spinner.styl */
+.fixed_promo_banner_spinner {
+  position: relative;
+  display: inline-block;
+  color: var(--color_white);
+  vertical-align: middle;
+}
+.fixed_promo_banner_spinner.fixed_promo_banner___size-162 {
+  width: 16px;
+  height: 16px;
+}
+.fixed_promo_banner_spinner.fixed_promo_banner___size-202 {
+  width: 20px;
+  height: 20px;
+}
+.fixed_promo_banner_spinner.fixed_promo_banner___size-402 {
+  width: 40px;
+  height: 40px;
+}
+.fixed_promo_banner_spinner.fixed_promo_banner___size-48 {
+  width: 48px;
+  height: 48px;
+}
+.fixed_promo_banner_spinner.fixed_promo_banner___view-secondary2 {
+  color: var(--color_secondary);
+}
+.fixed_promo_banner_spinner.fixed_promo_banner___light3 {
+  color: var(--color_orange);
+}
+.fixed_promo_banner_spinner.fixed_promo_banner___outline2,
+.fixed_promo_banner_spinner.fixed_promo_banner___clean2 {
+  color: var(--color_secondary);
+}
+.fixed_promo_banner_spinner:before,
+.fixed_promo_banner_spinner:after,
+.fixed_promo_banner_el:before,
+.fixed_promo_banner_el:after {
+  position: absolute;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 2px solid transparent;
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: fixed_promo_banner_spinner 1.2s cubic-bezier(.5, 0, .5, 1) infinite;
+  content: "";
+}
+.fixed_promo_banner_spinner.fixed_promo_banner___size-48:before,
+.fixed_promo_banner_spinner.fixed_promo_banner___size-48:after,
+.fixed_promo_banner_spinner.fixed_promo_banner___size-48 .fixed_promo_banner_el:before,
+.fixed_promo_banner_spinner.fixed_promo_banner___size-48 .fixed_promo_banner_el:after {
+  border-width: 4px;
+}
+.fixed_promo_banner_spinner:after {
+  animation-delay: -.45s;
+}
+.fixed_promo_banner_el:before {
+  animation-delay: -.3s;
+}
+.fixed_promo_banner_el:after {
+  animation-delay: -.15s;
+}
+@keyframes fixed_promo_banner_spinner {
+  0% {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Button/ButtonCore.styl */
+.fixed_promo_banner_button-core {
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  margin: 0;
+  border: 0;
+  overflow: visible;
+  color: var(--color_white);
+  font-weight: 400;
+  white-space: nowrap;
+  text-align: center;
+  background-color: var(--color_orange_new);
+  outline: none;
+  transition: box-shadow .1s ease-in, background-color .1s ease-in;
+  user-select: none;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___size-l {
+  height: 40px;
+  padding: 8px 16px;
+  border-radius: 16px;
+  font-size: var(--fs-l);
+  line-height: var(--lh-n);
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___size-m {
+  height: 32px;
+  padding: 0 16px;
+  border-radius: 16px;
+  font-size: var(--fs-n);
+  line-height: 32px;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___size-s {
+  height: 24px;
+  padding: 0 12px;
+  border-radius: 12px;
+  font-size: var(--fs-s);
+  line-height: 24px;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___wide {
+  width: 100%;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___circle {
+  min-width: 0;
+  padding: 0;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___circle.fixed_promo_banner___size-m {
+  width: 32px;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___circle.fixed_promo_banner___size-s {
+  width: 24px;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___view-secondary {
+  color: var(--color_secondary);
+  background-color: var(--color_main-008);
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___view-secondary.fixed_promo_banner___high_contrast {
+  color: var(--color_main);
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___light {
+  color: var(--color_orange_new);
+  background-color: var(--color_orange-light);
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___white {
+  color: #333;
+  background-color: var(--color_white);
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___white-secondary {
+  color: var(--color_white);
+  background-color: var(--color_white-008);
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___eye-catching {
+  background-color: #87189d;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___view_accent {
+  color: var(--color_white);
+  background-color: #1abaff;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___dark {
+  color: var(--color_white);
+  background-color: #0009;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___outline {
+  color: var(--color_secondary);
+  background-color: var(--color_surface);
+  box-shadow: inset 0 0 0 1px var(--color_gray-stub);
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___clean {
+  color: var(--color_secondary);
+  background-color: transparent;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___no-radius {
+  border-radius: 0;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___radius-8 {
+  border-radius: 8px;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___radius-16 {
+  border-radius: 16px;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___radius-40 {
+  border-radius: 40px;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___center-align {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: normal;
+}
+.fixed_promo_banner_content2 {
+  display: block;
+}
+.fixed_promo_banner_content2.fixed_promo_banner___center-align {
+  display: flex;
+  align-items: center;
+}
+.fixed_promo_banner_spinner2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___loading .fixed_promo_banner_content2 {
+  z-index: -1;
+  opacity: 0;
+}
+.fixed_promo_banner_button-core.fixed_promo_banner___loading .fixed_promo_banner_spinner2 {
+  display: flex;
+}
+.fixed_promo_banner_button-core-container:hover.fixed_promo_banner_button-core,
+.fixed_promo_banner_button-core-container:focus.fixed_promo_banner_button-core,
+.fixed_promo_banner_button-core-container:active.fixed_promo_banner_button-core,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active.fixed_promo_banner_button-core,
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core {
+  color: var(--color_white);
+  text-decoration: none;
+  background-color: var(--color_orange_hover);
+  box-shadow: 0 0 0 1px var(--color_orange_hover);
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___view-secondary,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___view-secondary,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___view-secondary,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___view-secondary {
+  color: var(--dynamic-text-and-icons-base-primary);
+  background-color: var(--color_main-012);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--color_main-012);
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___view-secondary.fixed_promo_banner___high_contrast,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___view-secondary.fixed_promo_banner___high_contrast,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___view-secondary.fixed_promo_banner___high_contrast,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___view-secondary.fixed_promo_banner___high_contrast {
+  color: var(--color_main);
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___light,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___light,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___light,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___light {
+  color: var(--color_orange_new);
+  background-color: var(--color_orange-light_hover);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--color_orange-light_hover);
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___white,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___white,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___white,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___white {
+  color: #333;
+  background-color: var(--color_white);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--color_main-012);
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___white-secondary,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___white-secondary,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___white-secondary,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___white-secondary {
+  color: var(--color_white);
+  background-color: var(--color_white-012);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--color_white-012);
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___outline,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___outline,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___outline,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___outline {
+  color: var(--color_secondary);
+  background-color: var(--color_on-surface);
+  outline: none;
+  box-shadow: 0 0 0 1px #0000001f;
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___clean,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___clean,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___clean,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___clean {
+  color: var(--color_secondary);
+  background-color: transparent;
+  outline: none;
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___eye-catching,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___eye-catching,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___eye-catching,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___eye-catching {
+  background-color: #6b0380;
+  box-shadow: 0 0 0 1px #6b0380;
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___view_accent,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___view_accent,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___view_accent,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___view_accent {
+  background-color: #1abaff;
+  box-shadow: 0 0 0 1px #1abaff;
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core.fixed_promo_banner___dark,
+.fixed_promo_banner_button-core-container:focus .fixed_promo_banner_button-core.fixed_promo_banner___dark,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core.fixed_promo_banner___dark,
+.fixed_promo_banner_button-core-container.fixed_promo_banner___active .fixed_promo_banner_button-core.fixed_promo_banner___dark {
+  background-color: #000c;
+  box-shadow: 0 0 0 1px #000c;
+}
+.fixed_promo_banner_button-core-container:disabled.fixed_promo_banner_button-core,
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core {
+  background-color: var(--color_orange_new);
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core.fixed_promo_banner___view-secondary {
+  background-color: var(--color_main-008);
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core.fixed_promo_banner___light {
+  background-color: var(--color_orange-light);
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core.fixed_promo_banner___white {
+  background-color: var(--color_white);
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core.fixed_promo_banner___white-secondary {
+  background-color: var(--color_white-008);
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core.fixed_promo_banner___outline {
+  background-color: var(--color_surface);
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core.fixed_promo_banner___clean {
+  background-color: transparent;
+}
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core.fixed_promo_banner___eye-catching {
+  background-color: #87189d;
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core.fixed_promo_banner___view_accent {
+  background-color: #1abaff;
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:disabled .fixed_promo_banner_button-core.fixed_promo_banner___dark {
+  background-color: #0009;
+  box-shadow: none;
+}
+.fixed_promo_banner_button-core-container:hover .fixed_promo_banner_button-core,
+.fixed_promo_banner_button-core-container:active .fixed_promo_banner_button-core {
+  outline: none;
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Link/Link.styl */
+.fixed_promo_banner_link {
+  text-decoration: none;
+}
+.fixed_promo_banner_link:hover {
+  text-decoration: underline;
+}
+.fixed_promo_banner_link.fixed_promo_banner___primary {
+  color: var(--color_main);
+}
+.fixed_promo_banner_link.fixed_promo_banner___secondary {
+  color: var(--color_secondary);
+}
+.fixed_promo_banner_link.fixed_promo_banner___active2 {
+  color: var(--color_orange);
+}
+.fixed_promo_banner_link.fixed_promo_banner___black {
+  color: var(--color_main);
+}
+.fixed_promo_banner_link.fixed_promo_banner___white2 {
+  color: var(--color_white);
+}
+.fixed_promo_banner_link.fixed_promo_banner___orange {
+  color: var(--color_orange);
+  text-decoration: none;
+}
+.fixed_promo_banner_link.fixed_promo_banner___orange:hover {
+  color: var(--color_action_active_new);
+}
+.fixed_promo_banner_link.fixed_promo_banner___none {
+  text-decoration: none;
+  cursor: auto;
+}
+.fixed_promo_banner_link.fixed_promo_banner___none:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.fixed_promo_banner_link.fixed_promo_banner___no-text-decor,
+.fixed_promo_banner_link.fixed_promo_banner___no-text-decor:hover {
+  text-decoration: none;
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Link/LinkButton.styl */
+.fixed_promo_banner_link-button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-decoration: none;
+  background: none;
+  outline: none;
+  -webkit-appearance: none;
+}
+.fixed_promo_banner_link-button:hover,
+.fixed_promo_banner_link-button:active {
+  outline: none;
+}
+
+/* fixed-promo-banner.css?file=../ui/components/Button/Button.styl */
+.fixed_promo_banner_button {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  opacity: 1;
+  transition: opacity .3s ease;
+}
+.fixed_promo_banner_button:focus-visible {
+  outline: var(--focus-outline);
+}
+.fixed_promo_banner_button:hover,
+.fixed_promo_banner_button:active {
+  outline: none;
+}
+.fixed_promo_banner_button.fixed_promo_banner___wide2 {
+  width: 100%;
+}
+.fixed_promo_banner_button.fixed_promo_banner___disabled {
+  cursor: default;
+  opacity: .5;
+}
+.fixed_promo_banner_button.fixed_promo_banner___no-animation {
+  transition: none;
+}
+
+/* fixed-promo-banner.css?file=components/ContentTypeTextAndImage/ContentTypeTextAndImage.styl */
+.fixed_promo_banner_container {
+  display: flex;
+  justify-content: space-between;
+}
+.fixed_promo_banner_content3 {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 12px 24px 24px;
+}
+.fixed_promo_banner_title {
+  font-size: var(--fs-l);
+  line-height: 21px;
+  padding: 0;
+  color: var(--color_main);
+  font-weight: 600;
+}
+.fixed_promo_banner_desc {
+  font-size: var(--fs-n);
+  line-height: 19px;
+  margin-top: 8px;
+  color: var(--color_main);
+}
+.fixed_promo_banner_img-wrapper {
+  flex-shrink: 0;
+  width: 96px;
+}
+.fixed_promo_banner_img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom;
+  background-position: center bottom;
+}
+.fixed_promo_banner_content-footer {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+/* fixed-promo-banner.css?file=components/ContentTypeFullImage/ContentTypeFullImage.styl */
+.fixed_promo_banner_content {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  padding: 24px;
+}
+.fixed_promo_banner_content.fixed_promo_banner___st1 {
+  --link-btn-bg: #f70;
+  --link-btn-fg: #fff;
+  --close-btn-bg: rgba(46,47,51,.12);
+  --close-btn-fg: #2e2f33;
+}
+.fixed_promo_banner_content.fixed_promo_banner___st2 {
+  --link-btn-bg: #f70;
+  --link-btn-fg: #fff;
+  --close-btn-bg: rgba(255,255,255,.12);
+  --close-btn-fg: #fff;
+}
+.fixed_promo_banner_content.fixed_promo_banner___st3 {
+  --link-btn-bg: #fff;
+  --link-btn-fg: #2e2f33;
+  --close-btn-bg: rgba(255,255,255,.12);
+  --close-btn-fg: #fff;
+}
+.fixed_promo_banner_link-btn {
+  --button-custom-text-color: var(--link-btn-fg);
+  --button-custom-background-color: var(--link-btn-bg);
+}
+.fixed_promo_banner_close-btn {
+  --button-custom-text-color: var(--close-btn-fg);
+  --button-custom-background-color: var(--close-btn-bg);
+}
+.fixed_promo_banner_action-link {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.fixed_promo_banner_close-icon-button {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 28px;
+  height: 28px;
+  line-height: 0;
+  color: var(--color_white);
+  border-radius: 50%;
+  background-color: var(--color_black-06);
+  transition: opacity .3s;
+}
+.fixed_promo_banner_close-icon-button:hover {
+  opacity: .8;
+}
+.fixed_promo_banner_background-image {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
+.fixed_promo_banner_content-footer2 {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+}
+
+/* fixed-promo-banner.css?file=components/FixedPromoBanner/FixedPromoBanner.styl */
+.fixed_promo_banner_promo-banner {
+  --promo-banner_width: 382px;
+  --promo-banner_offset-x: 20px;
+  --promo-banner_offset-y: 20px;
+  --promo-banner_animation-duration: .5s;
+  --promo-banner-background-color: var(--color_surface);
+  --promo-banner_z-index: 27;
+  position: fixed;
+  left: calc(var(--promo-banner_width) * -1);
+  bottom: var(--promo-banner_offset-y);
+  width: var(--promo-banner_width);
+  max-width: calc(100vw - var(--promo-banner_offset-x) * 2);
+  background-color: var(--promo-banner-background-color);
+  border-radius: 20px;
+  box-shadow: 0 -8px 80px 0 var(--color_black-032);
+  opacity: 0;
+  z-index: var(--promo-banner_z-index);
+}
+.fixed_promo_banner_promo-banner.fixed_promo_banner___full-image {
+  height: 178px;
+}
+:root.__is-layout-v6 .fixed_promo_banner_promo-banner {
+  border-radius: 24px;
+}
+@media (max-width: 767px) {
+  :root.__is-layout-v6 .fixed_promo_banner_promo-banner {
+    --promo-banner_offset-x: 8px;
+    --promo-banner_offset-y: 12px;
+    left: 50%;
+    transform: translate(-50%);
+  }
+}
+.fixed_promo_banner_promo-banner.fixed_promo_banner_enter-active,
+.fixed_promo_banner_promo-banner.fixed_promo_banner_exit-active {
+  animation-name: fixed_promo_banner_slideIn;
+  animation-timing-function: ease-out;
+  animation-fill-mode: both;
+  animation-duration: var(--promo-banner_animation-duration);
+}
+@media (max-width: 767px) {
+  :root.__is-layout-v6 .fixed_promo_banner_promo-banner.fixed_promo_banner_enter-active,
+  :root.__is-layout-v6 .fixed_promo_banner_promo-banner.fixed_promo_banner_exit-active {
+    transform: translate(-100vw);
+    animation-name: fixed_promo_banner_slideInMobile;
+  }
+}
+.fixed_promo_banner_promo-banner.fixed_promo_banner_enter-done {
+  left: var(--promo-banner_offset-x);
+  opacity: 1;
+}
+.fixed_promo_banner_promo-banner.fixed_promo_banner_exit-active {
+  animation-direction: reverse;
+}
+.fixed_promo_banner_promo-banner-content {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.fixed_promo_banner_info {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 25;
+}
+@keyframes fixed_promo_banner_slideIn {
+  0% {
+    opacity: 0;
+  }
+  80% {
+    transform: translate(calc(var(--promo-banner_width) + 2 * var(--promo-banner_offset-x)));
+  }
+  to {
+    opacity: 1;
+    transform: translate(calc(var(--promo-banner_width) + var(--promo-banner_offset-x)));
+  }
+}
+@keyframes fixed_promo_banner_slideInMobile {
+  0% {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%);
+  }
+}
+/*# sourceMappingURL=fixed-promo-banner-latest-IG4G7WZ7.css.map */

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "m047w22qpkg=",
+  "success": true,
+  "projectFilePath": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\tempInspect\\tempInspect.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\system.collections.immutable\\8.0.0\\system.collections.immutable.8.0.0.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\system.reflection.metadata\\8.0.0\\system.reflection.metadata.8.0.0.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\system.reflection.metadataloadcontext\\8.0.0\\system.reflection.metadataloadcontext.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

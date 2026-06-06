@@ -1,0 +1,5 @@
+define(["OK/utils/utils","jquery","OK/logger","OK/AjaxNavigationLog","OK/utils/screens"],function(m,h,j,y,A){
+var i = {};"use strict";var a={};var v=m.deferred();function u(e){v.resolve(e)}function s(e){var r=a[e];var t;var o;var n=new Promise(function(k,b){var c=OK.hookModel.getHookById(e);if(c){var O=c["getInstance"]?c.getInstance():void 0;k(O);return}t=k;o=b});if(t&&o){n.resolve=t;n.reject=o;if(!r||!r.length){r=[];a[e]=r}r.push(n)}return n}function f(e,r){var t=a[r];if(t&&t.length){var o=t.indexOf(e);if(o!==-1){t.splice(o,1)}}}function d(e,r){var t=a[e];if(t){delete a[e];t.forEach(function(o){o.resolve(r)})}}function l(e){return e.substring(e.lastIndexOf("_")+1)}function g(e,r){return v.promise.then(function(t){t.createHook(e,r)})}var H={init:u,hookActivated:s,removeObserver:f,activatedCallback:d,extractHookId:l,createHook:g};i.activatedCallback=d;i.createHook=g;i.default=H;i.extractHookId=l;i.hookActivated=s;i.init=u;i.removeObserver=f;Object.defineProperty(i,"__esModule",{value:true})
+return i;
+});
+//# sourceMappingURL=HookModel_loz1s660.js.map

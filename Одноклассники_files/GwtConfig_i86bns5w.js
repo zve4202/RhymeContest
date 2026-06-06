@@ -1,0 +1,5 @@
+define([],function(){
+var i = {};"use strict";function s(e,n){if(!(e instanceof n)){throw new TypeError("Cannot call a class as a function")}}function c(e,n){for(var a=0;a<n.length;a++){var t=n[a];t.enumerable=t.enumerable||false;t.configurable=true;if("value"in t)t.writable=true;Object.defineProperty(e,t.key,t)}}function r(e,n,a){if(n)c(e.prototype,n);return e}function u(e,n){if(n!=null&&typeof Symbol!=="undefined"&&n[Symbol.hasInstance]){return!!n[Symbol.hasInstance](e)}else{return e instanceof n}}var f={};function y(e){var n=e?e.replace(/<!--/ig,"").replace(/-->/ig,""):null;return n?JSON.parse(n):null}var l=function(){function e(n){s(this,e);this.data={};var a;if(f.hasOwnProperty(n)){if(u(f[n],e)){return f[n]}a=f[n]}else{var t=document.getElementById("hook_Cfg_"+n);if(!t){t=document.getElementById(n)}if(t){try{a=y(t.innerHTML)}catch(g){a={}}}}this.setData(a);f[n]=this}r(e,[{key:"setData",value:function n(a){this.data=a}}]);return e}();function o(e,n){if(u(f[e],l)){f[e].setData(n)}else{f[e]=n}}i.GwtConfig=l;i.applyConfig=o
+return i;
+});
+//# sourceMappingURL=GwtConfig_i86bns5w.js.map

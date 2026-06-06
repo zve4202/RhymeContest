@@ -1,0 +1,402 @@
+/* layer-close-button.css?file=../ui/components/Tooltip/Tooltip.styl */
+.layer_close_button_main {
+  position: relative;
+}
+.layer_close_button_main.layer_close_button___inner,
+.layer_close_button_wrap.layer_close_button___inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.layer_close_button_tooltip {
+  position: absolute;
+  z-index: 3201;
+  display: block;
+  color: var(--color_black-08);
+  font-size: 12px;
+  line-height: 1.4;
+  pointer-events: none;
+}
+.layer_close_button_tooltip.layer_close_button___top .layer_close_button_container:not(.layer_close_button___free) {
+  padding-bottom: 8px;
+  transform: translate(-50%, -100%);
+}
+.layer_close_button_tooltip.layer_close_button___top .layer_close_button_arrow {
+  bottom: 0;
+}
+.layer_close_button_tooltip.layer_close_button___top .layer_close_button_arrow:before {
+  top: -1px;
+  border-width: 5px 8px 0;
+  border-top-color: currentColor;
+}
+.layer_close_button_tooltip.layer_close_button___top.layer_close_button___inner {
+  left: 50%;
+}
+.layer_close_button_tooltip.layer_close_button___bottom .layer_close_button_container:not(.layer_close_button___free) {
+  padding-top: 8px;
+  transform: translate(-50%, -50%);
+}
+.layer_close_button_tooltip.layer_close_button___bottom .layer_close_button_arrow {
+  top: 0;
+}
+.layer_close_button_tooltip.layer_close_button___bottom .layer_close_button_arrow:before {
+  bottom: -1px;
+  border-width: 0 8px 5px;
+  border-bottom-color: currentColor;
+}
+.layer_close_button_tooltip.layer_close_button___bottom.layer_close_button___inner {
+  top: 100%;
+  left: 50%;
+}
+.layer_close_button_tooltip.layer_close_button___bottom.layer_close_button___inner .layer_close_button_container:not(.layer_close_button___free) {
+  transform: translate(-50%);
+}
+.layer_close_button_tooltip.layer_close_button___right .layer_close_button_container:not(.layer_close_button___free) {
+  padding-left: 10px;
+  transform: translateY(-100%);
+}
+.layer_close_button_tooltip.layer_close_button___right .layer_close_button_arrow {
+  top: 25%;
+  left: 0;
+  width: 10px;
+  height: 25px;
+  margin-left: 0;
+}
+.layer_close_button_tooltip.layer_close_button___right .layer_close_button_arrow:before {
+  right: 0;
+  left: 0;
+  border-width: 8px 5px 5px 0;
+  border-right-color: currentColor;
+}
+.layer_close_button_tooltip.layer_close_button___right.layer_close_button___inner {
+  top: 50%;
+  left: 100%;
+}
+.layer_close_button_tooltip.layer_close_button___right.layer_close_button___inner .layer_close_button_container:not(.layer_close_button___free) {
+  transform: translateY(-50%);
+}
+.layer_close_button_tooltip.layer_close_button___left .layer_close_button_container:not(.layer_close_button___free) {
+  padding-right: 10px;
+  transform: translate(-100%, -100%);
+}
+.layer_close_button_tooltip.layer_close_button___left .layer_close_button_arrow {
+  top: 25%;
+  right: 0;
+  left: auto;
+  width: 10px;
+  height: 25px;
+  margin-left: 0;
+}
+.layer_close_button_tooltip.layer_close_button___left .layer_close_button_arrow:before {
+  left: 0;
+  border-width: 5px 0 8px 5px;
+  border-left-color: currentColor;
+}
+.layer_close_button_tooltip.layer_close_button___left.layer_close_button___inner {
+  top: 50%;
+}
+.layer_close_button_tooltip.layer_close_button___left.layer_close_button___inner .layer_close_button_container:not(.layer_close_button___free) {
+  transform: translate(-100%, -50%);
+}
+.layer_close_button_tooltip .layer_close_button_content {
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 8px;
+  color: var(--color_white);
+  box-shadow: var(--box-shadow_global);
+  background-color: var(--color_black-08);
+}
+.layer_close_button_tooltip.layer_close_button___top:not(.layer_close_button___light) .layer_close_button_arrow:before {
+  top: 0;
+}
+.layer_close_button_tooltip.layer_close_button___bottom:not(.layer_close_button___light) .layer_close_button_arrow:before {
+  bottom: 0;
+}
+.layer_close_button_tooltip.layer_close_button___right .layer_close_button_arrow,
+.layer_close_button_tooltip.layer_close_button___left .layer_close_button_arrow {
+  position: absolute;
+  top: 50%;
+  height: 12px;
+  transform: translateY(-50%);
+}
+.layer_close_button_tooltip.layer_close_button___right .layer_close_button_arrow:before {
+  border-width: 6px 6px 6px 0;
+}
+.layer_close_button_tooltip.layer_close_button___left .layer_close_button_arrow:before {
+  border-width: 6px 0 6px 6px;
+}
+.layer_close_button_tooltip.layer_close_button___dark {
+  color: var(--color_black-08);
+}
+.layer_close_button_tooltip.layer_close_button___dark .layer_close_button_content {
+  background-color: var(--color_black-08);
+}
+.layer_close_button_tooltip.layer_close_button___light {
+  color: var(--color_surface);
+}
+.layer_close_button_tooltip.layer_close_button___light .layer_close_button_content {
+  border: 1px solid var(--color_main-008);
+  color: var(--color_main);
+  background-color: var(--color_surface);
+  box-shadow: 0 12px 24px var(--color_main-008);
+}
+.layer_close_button_container {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 200px;
+  pointer-events: auto;
+}
+.layer_close_button_tooltip.layer_close_button___inner .layer_close_button_container {
+  position: relative;
+}
+.layer_close_button_tooltip.layer_close_button_exit-done .layer_close_button_container,
+.layer_close_button_tooltip.layer_close_button___hide .layer_close_button_container {
+  visibility: hidden;
+  opacity: 0;
+}
+.layer_close_button_content {
+  display: inline-block;
+  padding: 4px 8px 6px;
+  border-radius: 4px;
+  color: #f0f0f0;
+  background-color: #333c;
+}
+.layer_close_button_content.layer_close_button___text-ellipsis {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: 180px;
+}
+.layer_close_button_content.layer_close_button___text-center {
+  text-align: center;
+}
+.layer_close_button_arrow {
+  position: absolute;
+  left: 50%;
+  height: 8px;
+  margin-left: -8px;
+}
+.layer_close_button_arrow:before {
+  position: absolute;
+  border-color: transparent;
+  border-style: solid;
+  content: "";
+}
+
+/* layer-close-button.css?file=../ui/components/Icon/Icon.styl */
+.layer_close_button_icon {
+  display: inline-block;
+}
+.layer_close_button_icon > svg {
+  display: block;
+}
+.layer_close_button_icon.layer_close_button___is-flipped {
+  transform: scaleX(-1);
+}
+.layer_close_button_icon.layer_close_button___margin-right {
+  margin-right: 4px;
+}
+.layer_close_button_icon.layer_close_button___margin-left {
+  margin-left: 4px;
+}
+.layer_close_button_icon.layer_close_button___size-8 {
+  width: 8px;
+  height: 8px;
+}
+.layer_close_button_icon.layer_close_button___size-10 {
+  width: 10px;
+  height: 10px;
+}
+.layer_close_button_icon.layer_close_button___size-12 {
+  width: 12px;
+  height: 12px;
+}
+.layer_close_button_icon.layer_close_button___size-16 {
+  width: 16px;
+  height: 16px;
+}
+.layer_close_button_icon.layer_close_button___size-18 {
+  width: 18px;
+  height: 18px;
+}
+.layer_close_button_icon.layer_close_button___size-20 {
+  width: 20px;
+  height: 20px;
+}
+.layer_close_button_icon.layer_close_button___size-24 {
+  width: 24px;
+  height: 24px;
+}
+.layer_close_button_icon.layer_close_button___size-26 {
+  width: 26px;
+  height: 26px;
+}
+.layer_close_button_icon.layer_close_button___size-28 {
+  width: 28px;
+  height: 28px;
+}
+.layer_close_button_icon.layer_close_button___size-32 {
+  width: 32px;
+  height: 32px;
+}
+.layer_close_button_icon.layer_close_button___size-36 {
+  width: 36px;
+  height: 36px;
+}
+.layer_close_button_icon.layer_close_button___size-40 {
+  width: 40px;
+  height: 40px;
+}
+.layer_close_button_icon.layer_close_button___size-44 {
+  width: 44px;
+  height: 44px;
+}
+.layer_close_button_icon.layer_close_button___size-48 {
+  width: 48px;
+  height: 48px;
+}
+.layer_close_button_icon.layer_close_button___size-54 {
+  width: 54px;
+  height: 54px;
+}
+.layer_close_button_icon.layer_close_button___size-56 {
+  width: 56px;
+  height: 56px;
+}
+.layer_close_button_icon.layer_close_button___size-60 {
+  width: 60px;
+  height: 60px;
+}
+.layer_close_button_icon.layer_close_button___size-64 {
+  width: 64px;
+  height: 64px;
+}
+.layer_close_button_icon.layer_close_button___size-80 {
+  width: 80px;
+  height: 80px;
+}
+.layer_close_button_icon.layer_close_button___size-96 {
+  width: 96px;
+  height: 96px;
+}
+.layer_close_button_icon.layer_close_button___size-100 {
+  width: 100px;
+  height: 100px;
+}
+.layer_close_button_icon.layer_close_button___size-120 {
+  width: 120px;
+  height: 120px;
+}
+.layer_close_button_icon.layer_close_button___size-128 {
+  width: 128px;
+  height: 128px;
+}
+.layer_close_button_icon.layer_close_button___size-132 {
+  width: 132px;
+  height: 132px;
+}
+.layer_close_button_icon.layer_close_button___size-144 {
+  width: 144px;
+  height: 144px;
+}
+.layer_close_button_icon.layer_close_button___size-152 {
+  width: 152px;
+  height: 152px;
+}
+.layer_close_button_icon.layer_close_button___size-160 {
+  width: 160px;
+  height: 160px;
+}
+.layer_close_button_icon.layer_close_button___size-176 {
+  width: 176px;
+  height: 176px;
+}
+.layer_close_button_icon.layer_close_button___size-208 {
+  width: 208px;
+  height: 208px;
+}
+.layer_close_button_icon.layer_close_button___size-240 {
+  width: 240px;
+  height: 240px;
+}
+.layer_close_button_icon.layer_close_button___size-288 {
+  width: 288px;
+  height: 288px;
+}
+.layer_close_button_icon.layer_close_button___size-full {
+  width: 100%;
+  height: 100%;
+}
+.svg-fill {
+  fill: currentColor;
+}
+.svg-stroke {
+  stroke: currentColor;
+}
+
+/* layer-close-button.css?file=../ui/components/Button/ButtonClean.styl */
+.layer_close_button_button-clean {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  font: inherit;
+  text-decoration: none;
+  text-align: inherit;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+}
+.layer_close_button_button-clean:focus-visible {
+  outline: var(--focus-outline);
+}
+
+/* layer-close-button.css?file=close-button/components/CloseButton/CloseButton.styl */
+.layer_close_button_close-button {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  z-index: 1;
+}
+.media-layer.__active .layer_close_button_close-button {
+  visibility: visible;
+}
+.media-layer.__process .layer_close_button_close-button,
+.media-layer.__active .layer_close_button_close-button.__hidden {
+  visibility: hidden;
+}
+.layer_close_button_close-button.layer_close_button___rounded {
+  position: absolute;
+  top: 0;
+  right: -16px;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+}
+.layer_close_button_close-button-icon {
+  box-sizing: border-box;
+  padding: 8px;
+  display: block;
+  color: var(--color_white-06);
+  width: 32px;
+  height: 32px;
+}
+.layer_close_button_close-button:hover .layer_close_button_close-button-icon,
+.media-layer:hover .layer_close_button_close-button-icon {
+  color: var(--color_white);
+}
+.layer_close_button_container2 {
+  padding-right: 10px;
+  transform: translate(-100%, -100%);
+}
+/*# sourceMappingURL=layer-close-button-latest-KG6Y7XAG.css.map */

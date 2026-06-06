@@ -1,0 +1,5 @@
+define([],function(){
+var u = {};"use strict";var f=1e3;var a=48;var l=4;var n;var e;var s;var i;var r;var o=false;function h(){if(o){return}var t=document.getElementById("music-preloader");n=document.createElement("canvas");n.width=a*2;n.height=a*2;n.style.width=a+"px";n.style.height=a+"px";t.appendChild(n);e=n.getContext("2d");e.lineCap="round";e.lineWidth=l*2;e.strokeStyle="#f9912f";o=true;m()}function p(){var t;o=true;if(n){cancelAnimationFrame(r);(t=n.parentElement)==null?void 0:t.removeChild(n);n=null}}function d(t){return{start:0,end:Math.PI*2*t}}function I(t){return{start:2*Math.PI*t,end:2*Math.PI}}function A(t){return t<.5?2*t*t:-1+(4-2*t)*t}function c(){var t=Math.min((Date.now()-s)/f,1);var v=i(A(t));e==null?void 0:e.clearRect(0,0,a*2,a*2);e==null?void 0:e.beginPath();e==null?void 0:e.arc(a,a,a-l,v.start,v.end);e==null?void 0:e.stroke();if(t<1){r=requestAnimationFrame(c)}else{m()}}function m(){i=i===d?I:d;s=Date.now();r=requestAnimationFrame(c)}u.start=h;u.stop=p
+return u;
+});
+//# sourceMappingURL=preloader_mqnk9zov.js.map

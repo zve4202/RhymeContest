@@ -1,0 +1,366 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Tests\\RhymeContest.Tests.csproj": {}
+  },
+  "projects": {
+    "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Module\\RhymeContest.Module.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Module\\RhymeContest.Module.csproj",
+        "projectName": "RhymeContest.Module",
+        "projectPath": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Module\\RhymeContest.Module.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Module\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 25.2\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 25.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\DevExpress 25.2\\Components\\System\\Components\\Packages": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreLockProperties": {
+          "restorePackagesWithLockFile": "true"
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Azure.Identity": {
+              "target": "Package",
+              "version": "[1.17.1, )",
+              "versionCentrallyManaged": true
+            },
+            "DevExpress.ExpressApp": {
+              "target": "Package",
+              "version": "[25.2.7, )",
+              "versionCentrallyManaged": true
+            },
+            "DevExpress.ExpressApp.CodeAnalysis": {
+              "target": "Package",
+              "version": "[25.2.7, )",
+              "versionCentrallyManaged": true
+            },
+            "DevExpress.ExpressApp.ConditionalAppearance": {
+              "target": "Package",
+              "version": "[25.2.7, )",
+              "versionCentrallyManaged": true
+            },
+            "DevExpress.ExpressApp.EFCore": {
+              "target": "Package",
+              "version": "[25.2.7, )",
+              "versionCentrallyManaged": true
+            },
+            "DevExpress.ExpressApp.Security": {
+              "target": "Package",
+              "version": "[25.2.7, )",
+              "versionCentrallyManaged": true
+            },
+            "DevExpress.ExpressApp.Validation": {
+              "target": "Package",
+              "version": "[25.2.7, )",
+              "versionCentrallyManaged": true
+            },
+            "DevExpress.Persistent.Base": {
+              "target": "Package",
+              "version": "[25.2.7, )",
+              "versionCentrallyManaged": true
+            },
+            "DevExpress.Persistent.BaseImpl.EFCore": {
+              "target": "Package",
+              "version": "[25.2.7, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.CodeAnalysis.CSharp": {
+              "target": "Package",
+              "version": "[4.10.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.CodeAnalysis.CSharp.Workspaces": {
+              "target": "Package",
+              "version": "[4.10.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.CodeAnalysis.Common": {
+              "target": "Package",
+              "version": "[4.10.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.CodeAnalysis.Workspaces.MSBuild": {
+              "target": "Package",
+              "version": "[4.10.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.1.2, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "suppressParent": "None",
+              "target": "Package",
+              "version": "[8.0.18, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.18, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.Proxies": {
+              "target": "Package",
+              "version": "[8.0.18, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.18, )",
+              "versionCentrallyManaged": true
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.14.0, )",
+              "versionCentrallyManaged": true
+            },
+            "System.Security.Cryptography.Xml": {
+              "target": "Package",
+              "version": "[9.0.15, )",
+              "noWarn": [
+                "NU1510"
+              ],
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "Azure.Identity": "1.17.1",
+            "Coverlet.Collector": "6.0.0",
+            "DevExpress.Drawing.Skia": "25.2.7",
+            "DevExpress.ExpressApp": "25.2.7",
+            "DevExpress.ExpressApp.Api.EFCore.All": "25.2.7",
+            "DevExpress.ExpressApp.Blazor": "25.2.7",
+            "DevExpress.ExpressApp.CodeAnalysis": "25.2.7",
+            "DevExpress.ExpressApp.ConditionalAppearance": "25.2.7",
+            "DevExpress.ExpressApp.EFCore": "25.2.7",
+            "DevExpress.ExpressApp.Security": "25.2.7",
+            "DevExpress.ExpressApp.Validation": "25.2.7",
+            "DevExpress.ExpressApp.Validation.Blazor": "25.2.7",
+            "DevExpress.ExpressApp.Validation.Win": "25.2.7",
+            "DevExpress.ExpressApp.Win": "25.2.7",
+            "DevExpress.ExpressApp.Win.Design": "25.2.7",
+            "DevExpress.Persistent.Base": "25.2.7",
+            "DevExpress.Persistent.BaseImpl.EFCore": "25.2.7",
+            "DevExpress.RichEdit.Export": "25.2.7",
+            "DevExpress.Win.Design": "25.2.7",
+            "Microsoft.CodeAnalysis.Common": "4.10.0",
+            "Microsoft.CodeAnalysis.CSharp": "4.10.0",
+            "Microsoft.CodeAnalysis.CSharp.Workspaces": "4.10.0",
+            "Microsoft.CodeAnalysis.Workspaces.MSBuild": "4.10.0",
+            "Microsoft.Data.SqlClient": "6.1.2",
+            "Microsoft.EntityFrameworkCore.Design": "8.0.18",
+            "Microsoft.EntityFrameworkCore.InMemory": "8.0.18",
+            "Microsoft.EntityFrameworkCore.Proxies": "8.0.18",
+            "Microsoft.EntityFrameworkCore.SqlServer": "8.0.18",
+            "Microsoft.NET.Test.Sdk": "18.5.0",
+            "Swashbuckle.AspNetCore": "6.9.0",
+            "Swashbuckle.AspNetCore.Annotations": "6.9.0",
+            "System.IdentityModel.Tokens.Jwt": "8.14.0",
+            "System.Reflection.MetadataLoadContext": "8.0.0",
+            "System.Security.Cryptography.Xml": "9.0.15",
+            "xunit": "2.6.0",
+            "xunit.runner.visualstudio": "2.8.0"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Tests\\RhymeContest.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Tests\\RhymeContest.Tests.csproj",
+        "projectName": "RhymeContest.Tests",
+        "projectPath": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Tests\\RhymeContest.Tests.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 25.2\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 25.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\DevExpress 25.2\\Components\\System\\Components\\Packages": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Module\\RhymeContest.Module.csproj": {
+                "projectPath": "E:\\CS\\26\\RhymeContest.Projects\\RhymeContest\\RhymeContest.Module\\RhymeContest.Module.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreLockProperties": {
+          "restorePackagesWithLockFile": "true"
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Coverlet.Collector": {
+              "target": "Package",
+              "version": "[6.0.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[18.5.0, )",
+              "versionCentrallyManaged": true
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.6.0, )",
+              "versionCentrallyManaged": true
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.8.0, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "Azure.Identity": "1.17.1",
+            "Coverlet.Collector": "6.0.0",
+            "DevExpress.Drawing.Skia": "25.2.7",
+            "DevExpress.ExpressApp": "25.2.7",
+            "DevExpress.ExpressApp.Api.EFCore.All": "25.2.7",
+            "DevExpress.ExpressApp.Blazor": "25.2.7",
+            "DevExpress.ExpressApp.CodeAnalysis": "25.2.7",
+            "DevExpress.ExpressApp.ConditionalAppearance": "25.2.7",
+            "DevExpress.ExpressApp.EFCore": "25.2.7",
+            "DevExpress.ExpressApp.Security": "25.2.7",
+            "DevExpress.ExpressApp.Validation": "25.2.7",
+            "DevExpress.ExpressApp.Validation.Blazor": "25.2.7",
+            "DevExpress.ExpressApp.Validation.Win": "25.2.7",
+            "DevExpress.ExpressApp.Win": "25.2.7",
+            "DevExpress.ExpressApp.Win.Design": "25.2.7",
+            "DevExpress.Persistent.Base": "25.2.7",
+            "DevExpress.Persistent.BaseImpl.EFCore": "25.2.7",
+            "DevExpress.RichEdit.Export": "25.2.7",
+            "DevExpress.Win.Design": "25.2.7",
+            "Microsoft.CodeAnalysis.Common": "4.10.0",
+            "Microsoft.CodeAnalysis.CSharp": "4.10.0",
+            "Microsoft.CodeAnalysis.CSharp.Workspaces": "4.10.0",
+            "Microsoft.CodeAnalysis.Workspaces.MSBuild": "4.10.0",
+            "Microsoft.Data.SqlClient": "6.1.2",
+            "Microsoft.EntityFrameworkCore.Design": "8.0.18",
+            "Microsoft.EntityFrameworkCore.InMemory": "8.0.18",
+            "Microsoft.EntityFrameworkCore.Proxies": "8.0.18",
+            "Microsoft.EntityFrameworkCore.SqlServer": "8.0.18",
+            "Microsoft.NET.Test.Sdk": "18.5.0",
+            "Swashbuckle.AspNetCore": "6.9.0",
+            "Swashbuckle.AspNetCore.Annotations": "6.9.0",
+            "System.IdentityModel.Tokens.Jwt": "8.14.0",
+            "System.Reflection.MetadataLoadContext": "8.0.0",
+            "System.Security.Cryptography.Xml": "9.0.15",
+            "xunit": "2.6.0",
+            "xunit.runner.visualstudio": "2.8.0"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

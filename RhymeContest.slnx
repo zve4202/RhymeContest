@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="EasyTest" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="../../GH.Meshok.Sln/AppCleaner/AppCleaner.csproj">
+    <BuildType Solution="EasyTest|*" Project="Release" />
+  </Project>
+  <Project Path="../../VS.Helper/VS.Helper/VS.Helper.csproj" Id="7420bd9f-4f44-41bf-b8fb-bb1ec4478acf">
+    <BuildType Solution="EasyTest|*" Project="Release" />
+  </Project>
+  <Project Path="RhymeContest.Blazor.Server/RhymeContest.Blazor.Server.csproj" />
+  <Project Path="RhymeContest.Module/RhymeContest.Module.csproj" />
+  <Project Path="RhymeContest.Tests/RhymeContest.Tests.csproj">
+    <BuildType Solution="EasyTest|*" Project="Debug" />
+  </Project>
+  <Project Path="RhymeContest.Win/RhymeContest.Win.csproj" />
+</Solution>

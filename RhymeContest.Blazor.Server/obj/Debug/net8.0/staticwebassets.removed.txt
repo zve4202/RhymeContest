@@ -1,0 +1,2 @@
+E:\CS\26\RhymeContest.Projects\RhymeContest\RhymeContest.Blazor.Server\wwwroot\изображения\Логотип.svg
+E:\CS\26\RhymeContest.Projects\RhymeContest\RhymeContest.Blazor.Server\wwwroot\изображения\SplashScreen.svg

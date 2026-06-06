@@ -1,0 +1,341 @@
+/* dzen-modal-layer.css?file=../ui/components/Icon/Icon.styl */
+.dzen_modal_layer_icon {
+  display: inline-block;
+}
+.dzen_modal_layer_icon > svg {
+  display: block;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___is-flipped {
+  transform: scaleX(-1);
+}
+.dzen_modal_layer_icon.dzen_modal_layer___margin-right {
+  margin-right: 4px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___margin-left {
+  margin-left: 4px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-8 {
+  width: 8px;
+  height: 8px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-10 {
+  width: 10px;
+  height: 10px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-12 {
+  width: 12px;
+  height: 12px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-16 {
+  width: 16px;
+  height: 16px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-18 {
+  width: 18px;
+  height: 18px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-20 {
+  width: 20px;
+  height: 20px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-24 {
+  width: 24px;
+  height: 24px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-26 {
+  width: 26px;
+  height: 26px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-28 {
+  width: 28px;
+  height: 28px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-32 {
+  width: 32px;
+  height: 32px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-36 {
+  width: 36px;
+  height: 36px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-40 {
+  width: 40px;
+  height: 40px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-44 {
+  width: 44px;
+  height: 44px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-48 {
+  width: 48px;
+  height: 48px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-54 {
+  width: 54px;
+  height: 54px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-56 {
+  width: 56px;
+  height: 56px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-60 {
+  width: 60px;
+  height: 60px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-64 {
+  width: 64px;
+  height: 64px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-80 {
+  width: 80px;
+  height: 80px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-96 {
+  width: 96px;
+  height: 96px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-100 {
+  width: 100px;
+  height: 100px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-120 {
+  width: 120px;
+  height: 120px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-128 {
+  width: 128px;
+  height: 128px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-132 {
+  width: 132px;
+  height: 132px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-144 {
+  width: 144px;
+  height: 144px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-152 {
+  width: 152px;
+  height: 152px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-160 {
+  width: 160px;
+  height: 160px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-176 {
+  width: 176px;
+  height: 176px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-208 {
+  width: 208px;
+  height: 208px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-240 {
+  width: 240px;
+  height: 240px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-288 {
+  width: 288px;
+  height: 288px;
+}
+.dzen_modal_layer_icon.dzen_modal_layer___size-full {
+  width: 100%;
+  height: 100%;
+}
+.svg-fill {
+  fill: currentColor;
+}
+.svg-stroke {
+  stroke: currentColor;
+}
+
+/* dzen-modal-layer.css?file=../ui/components/ModalOutScroll/ModalOutScroll.styl */
+.dzen_modal_layer_modal-out-scroll-wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: 3200;
+  overflow-x: auto;
+}
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___showScroll {
+  overflow-y: auto;
+  background: var(--color_black-08);
+}
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_modal-out-scroll-overlay,
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_modal-out-scroll-overlay {
+  background: #0000008f;
+}
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_modal-out-scroll-body,
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_modal-out-scroll-body,
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_bottom-control-box,
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_bottom-control-box {
+  width: 100%;
+  max-width: 640px;
+  box-sizing: border-box;
+}
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_modal-out-scroll-body,
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_modal-out-scroll-body {
+  padding: 32px;
+  border-radius: 20px;
+}
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_modal-out-scroll-over-body,
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_modal-out-scroll-over-body {
+  min-height: 44px;
+}
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_close-control,
+.dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_close-control {
+  margin-left: 16px;
+}
+@media (max-width: 767px) {
+  .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_modal-out-scroll-wrapper-body,
+  .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_modal-out-scroll-wrapper-body {
+    flex-direction: column-reverse;
+    align-items: end;
+    margin-top: auto;
+    max-width: 640px;
+  }
+  .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_modal-out-scroll-body,
+  .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_modal-out-scroll-body {
+    min-width: 0;
+    padding: 16px;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+  }
+  .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_modal-out-scroll-over-body,
+  .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_modal-out-scroll-over-body {
+    min-height: 68px;
+  }
+  .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_close-control,
+  .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_close-control {
+    margin-top: -56px;
+    margin-left: -56px;
+  }
+}
+@media (max-width: 640px) {
+  :root.__is-layout-v6 .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_modal-out-scroll-wrapper-body,
+  :root.__is-layout-v6 .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_modal-out-scroll-wrapper-body {
+    position: relative;
+    flex-direction: row;
+  }
+  :root.__is-layout-v6 .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-dynamic-type .dzen_modal_layer_close-control,
+  :root.__is-layout-v6 .dzen_modal_layer_modal-out-scroll-wrapper.dzen_modal_layer___is-adaptive-two-static-type .dzen_modal_layer_close-control {
+    position: absolute;
+    top: 0;
+  }
+}
+.dzen_modal_layer_modal-out-scroll {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+.dzen_modal_layer_modal-out-scroll-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color_black-08);
+}
+.dzen_modal_layer_modal-out-scroll-overlay.dzen_modal_layer___opacity {
+  opacity: 0;
+}
+.dzen_modal_layer_modal-out-scroll-over-body {
+  min-width: 100%;
+  min-height: 20px;
+}
+.dzen_modal_layer_modal-out-scroll-wrapper-body {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  justify-content: center;
+}
+.dzen_modal_layer_modal-out-scroll-body {
+  position: relative;
+  width: 700px;
+  padding: 16px 24px;
+  border-radius: 8px;
+  background: var(--color_surface);
+}
+.dzen_modal_layer_close-control {
+  margin: 0;
+  border: 0;
+  text-decoration: none;
+  background: 0 0;
+  outline: 0;
+  cursor: pointer;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+.dzen_modal_layer_close-control .dzen_modal_layer_close-icon {
+  padding: 4px;
+  color: var(--color_white-06);
+}
+.dzen_modal_layer_close-control .dzen_modal_layer_close-icon:hover {
+  color: var(--color_white);
+}
+.dzen_modal_layer_close-control.dzen_modal_layer___flying {
+  position: fixed;
+}
+.dzen_modal_layer_close-control:focus-visible {
+  outline: var(--focus-outline);
+  border-radius: var(--border-radius);
+}
+.dzen_modal_layer_bottom-control-box {
+  position: fixed;
+  width: 700px;
+}
+.dzen_modal_layer_bottom-control-box {
+  bottom: 0;
+}
+
+/* dzen-modal-layer.css?file=../ui/components/Image/Image.styl */
+.dzen_modal_layer_image {
+  display: inline-block;
+}
+
+/* dzen-modal-layer.css?file=ui/dzen-stub/DzenStub.styl */
+.dzen_modal_layer_stub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 264px;
+  font-size: var(--fs-l);
+  line-height: 21px;
+  text-align: center;
+  padding: 24px;
+}
+.dzen_modal_layer_stub-image {
+  width: 112px;
+  height: 112px;
+  margin-bottom: 12px;
+}
+.dzen_modal_layer_stub-title {
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.dzen_modal_layer_stub-text {
+  margin-bottom: 12px;
+}
+
+/* dzen-modal-layer.css?file=ui/dzen-modal-layer/components/DzenArticle/DzenArticle.styl */
+.dzen_modal_layer_container {
+  height: 100%;
+}
+
+/* dzen-modal-layer.css?file=ui/dzen-modal-layer/components/DzenChannel/DzenChannel.styl */
+.dzen_modal_layer_container2 {
+  height: 100%;
+}
+
+/* dzen-modal-layer.css?file=ui/dzen-modal-layer/components/DzenLayerComponent/DzenLayerComponent.styl */
+.dzen_modal_layer_layer-body {
+  width: 1152px;
+  min-height: calc(100vh - 20px);
+  padding: 0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+/*# sourceMappingURL=dzen-modal-layer-latest-ATDHGSNS.css.map */

@@ -1,0 +1,5 @@
+define(["OK/utils/environment","OK/cookie"],function(a,f){
+var t = {};"use strict";function l(e,n){if(!(e instanceof n)){throw new TypeError("Cannot call a class as a function")}}function o(e,n){for(var c=0;c<n.length;c++){var i=n[c];i.enumerable=i.enumerable||false;i.configurable=true;if("value"in i)i.writable=true;Object.defineProperty(e,i.key,i)}}function u(e,n,c){if(n)o(e.prototype,n);return e}var r=function(){function e(){l(this,e)}u(e,[{key:"_onclick",value:function n(){OK.logging.logger.success("banner.place",this.place,"click");if(a.isDebug){console.info("banner click "+this.place)}}},{key:"activate",value:function n(c){this.place=c.getAttribute("data-place");this._onclickHandler=this._onclick.bind(this);c.addEventListener("click",this._onclickHandler)}},{key:"deactivate",value:function n(c){c.removeEventListener("click",this._onclickHandler)}}]);return e}();t.default=r;Object.defineProperty(t,"__esModule",{value:true})
+return t;
+});
+//# sourceMappingURL=_ClickLog_dju7bjmu.js.map
